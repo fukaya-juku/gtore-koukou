@@ -473,6 +473,14 @@
        "title": "2025年度 第3回（1月実施）",
        "links": [
         {
+         "label": "リスニング解説（音声・台本つき）",
+         "url": "listen/eiken2-2025-3.html"
+        },
+        {
+         "label": "筆記 くわしい解説",
+         "url": "kaisetsu/eiken2-2025-3-hikki.pdf"
+        },
+        {
          "label": "問題",
          "url": "https://www.eiken.or.jp/eiken/exam/kakomon/2025-3-1ji-2kyu.pdf"
         },
