@@ -29,3 +29,10 @@ h1{font-size:22px;margin:4px 0 14px;color:var(--c)}
 .btn.sub{background:var(--c-soft);color:var(--c)}
 .note{font-size:14px;color:var(--soft);margin:10px 0 0}
 .memo{background:#fff8e6;border-radius:14px;padding:12px 14px;font-size:15px;margin-bottom:14px}
+
+.qr-link{margin-top:18px}
+.qr-box{text-align:center}
+.qr{display:inline-block;background:#fff;padding:14px;border-radius:14px}
+.qr svg{display:block;width:260px;height:260px;max-width:70vw;max-height:70vw}
+.qr-url{font-size:14px;color:var(--soft);word-break:break-all;margin:12px 0}
+button.btn{border:0;cursor:pointer}

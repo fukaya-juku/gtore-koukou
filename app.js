@@ -30,9 +30,11 @@
     setColor(sec && sec.color);
     window.scrollTo(0, 0);
 
+    if (p[0] === 'qr') { nav.hidden = false; crumbs.innerHTML = '<li>QRコード</li>'; showQR(); return; }
     if (!sec) {
       view.innerHTML = `<h1>メニュー</h1><p class="lead">大学入試の過去問（問題・解答・解説）</p><div class="cards">` +
-        data.sections.map(s => card(`#/${s.id}`, s.title, s.sub, s.color)).join('') + `</div>`;
+        data.sections.map(s => card(`#/${s.id}`, s.title, s.sub, s.color)).join('') + `</div>` +
+        `<div class="cards qr-link">${card('#/qr', 'QRコード', 'このアプリを友だち・生徒に教える', '#5b6475')}</div>`;
       return;
     }
     if (!item) {
@@ -46,6 +48,18 @@
         <div class="btns">${g.links.map((l, k) => `<a class="btn${k > 0 && l.sub ? ' sub' : ''}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>
         ${g.note ? `<p class="note">${esc(g.note)}</p>` : ''}</section>`).join('') +
       (item.source ? `<p class="note">出典：${esc(item.source)}</p>` : '');
+  }
+
+  // QRコード画面：このアプリのURLを大きなQRで表示（スマホで読み取るとこのアプリが開く）
+  const APP_URL = location.origin + location.pathname.replace(/index\.html$/, '');
+  function showQR() {
+    view.innerHTML = `<h1>QRコード</h1><p class="lead">スマホのカメラで読み取ると、Gトレ高校が開きます。</p>
+      <div class="box qr-box"><div id="qr" class="qr"></div><p class="qr-url">${esc(APP_URL)}</p>
+      <div class="btns" style="justify-content:center"><button type="button" class="btn" id="qrCopy">URLをコピー</button></div></div>`;
+    try { const qr = qrcode(0, 'M'); qr.addData(APP_URL); qr.make();
+      document.getElementById('qr').innerHTML = qr.createSvgTag({ cellSize: 8, margin: 2, scalable: true }); }
+    catch (e) { document.getElementById('qr').textContent = 'QRコードを表示できませんでした。'; }
+    document.getElementById('qrCopy').onclick = e => { navigator.clipboard && navigator.clipboard.writeText(APP_URL).then(() => { e.target.textContent = 'コピーしました'; }); };
   }
 
   fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { data = d; render(); window.onhashchange = render; })
