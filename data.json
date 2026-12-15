@@ -436,6 +436,14 @@
        "title": "2026年度 第1回",
        "links": [
         {
+         "label": "リスニング解説（音声・台本つき）",
+         "url": "listen/eiken2-2026-1.html"
+        },
+        {
+         "label": "筆記 くわしい解説",
+         "url": "kaisetsu/eiken2-2026-1-hikki.pdf"
+        },
+        {
          "label": "問題",
          "url": "https://www.eiken.or.jp/eiken/exam/kakomon/2026-1-1ji-2kyu.pdf"
         },
