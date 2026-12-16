@@ -419,6 +419,14 @@
          "url": "listen/eiken2-2026-2.html"
         },
         {
+         "label": "タブレット学習（1問ずつ）",
+         "url": "study/eiken2.html?r=2026-2"
+        },
+        {
+         "label": "単語・熟語チェッカー",
+         "url": "study/eiken2.html?r=2026-2&m=check"
+        },
+        {
          "label": "解説（全問）",
          "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202602"
         },
@@ -456,6 +464,14 @@
          "url": "listen/eiken2-2026-1.html"
         },
         {
+         "label": "タブレット学習（1問ずつ）",
+         "url": "study/eiken2.html?r=2026-1"
+        },
+        {
+         "label": "単語・熟語チェッカー",
+         "url": "study/eiken2.html?r=2026-1&m=check"
+        },
+        {
          "label": "解説（全問）",
          "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202601"
         },
@@ -491,6 +507,14 @@
         {
          "label": "リスニング解説（音声・台本つき）",
          "url": "listen/eiken2-2025-3.html"
+        },
+        {
+         "label": "タブレット学習（1問ずつ）",
+         "url": "study/eiken2.html?r=2025-3"
+        },
+        {
+         "label": "単語・熟語チェッカー",
+         "url": "study/eiken2.html?r=2025-3&m=check"
         },
         {
          "label": "解説（全問）",
