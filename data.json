@@ -407,16 +407,20 @@
        "title": "2026年度 第2回",
        "links": [
         {
+         "label": "問題（音声つき）",
+         "url": "mondai/eiken2-2026-2.html"
+        },
+        {
+         "label": "くわしい解説（筆記）",
+         "url": "kaisetsu/eiken2-2026-2-hikki.pdf"
+        },
+        {
          "label": "リスニング解説（音声・台本つき）",
          "url": "listen/eiken2-2026-2.html"
         },
         {
-         "label": "筆記 くわしい解説",
-         "url": "kaisetsu/eiken2-2026-2-hikki.pdf"
-        },
-        {
-         "label": "問題",
-         "url": "https://www.eiken.or.jp/eiken/exam/kakomon/2026-2-1ji_2kyu.pdf"
+         "label": "解説（全問）",
+         "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202602"
         },
         {
          "label": "リスニング原稿",
@@ -433,10 +437,6 @@
         {
          "label": "解答",
          "url": "https://www.eiken.or.jp/eiken/result/pdf/202602F2kyu.pdf"
-        },
-        {
-         "label": "解説（全問）",
-         "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202602"
         }
        ]
       },
@@ -444,16 +444,20 @@
        "title": "2026年度 第1回",
        "links": [
         {
+         "label": "問題（音声つき）",
+         "url": "mondai/eiken2-2026-1.html"
+        },
+        {
+         "label": "くわしい解説（筆記）",
+         "url": "kaisetsu/eiken2-2026-1-hikki.pdf"
+        },
+        {
          "label": "リスニング解説（音声・台本つき）",
          "url": "listen/eiken2-2026-1.html"
         },
         {
-         "label": "筆記 くわしい解説",
-         "url": "kaisetsu/eiken2-2026-1-hikki.pdf"
-        },
-        {
-         "label": "問題",
-         "url": "https://www.eiken.or.jp/eiken/exam/kakomon/2026-1-1ji-2kyu.pdf"
+         "label": "解説（全問）",
+         "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202601"
         },
         {
          "label": "リスニング原稿",
@@ -470,10 +474,6 @@
         {
          "label": "解答",
          "url": "https://www.eiken.or.jp/eiken/result/pdf/202601F2kyu.pdf"
-        },
-        {
-         "label": "解説（全問）",
-         "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202601"
         }
        ]
       },
@@ -481,16 +481,20 @@
        "title": "2025年度 第3回（1月実施）",
        "links": [
         {
+         "label": "問題（音声つき）",
+         "url": "mondai/eiken2-2025-3.html"
+        },
+        {
+         "label": "くわしい解説（筆記）",
+         "url": "kaisetsu/eiken2-2025-3-hikki.pdf"
+        },
+        {
          "label": "リスニング解説（音声・台本つき）",
          "url": "listen/eiken2-2025-3.html"
         },
         {
-         "label": "筆記 くわしい解説",
-         "url": "kaisetsu/eiken2-2025-3-hikki.pdf"
-        },
-        {
-         "label": "問題",
-         "url": "https://www.eiken.or.jp/eiken/exam/kakomon/2025-3-1ji-2kyu.pdf"
+         "label": "解説（全問）",
+         "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202503"
         },
         {
          "label": "リスニング原稿",
@@ -507,10 +511,6 @@
         {
          "label": "解答",
          "url": "https://www.eiken.or.jp/eiken/result/pdf/202503F2kyu.pdf"
-        },
-        {
-         "label": "解説（全問）",
-         "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202503"
         }
        ]
       }

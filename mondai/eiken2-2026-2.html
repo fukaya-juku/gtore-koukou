@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英検2級 2026年度 第2回 問題（音声つき）</title><style>
+*{box-sizing:border-box} body{margin:0;font-family:"BIZ UDPGothic","Hiragino Maru Gothic ProN","Meiryo",sans-serif;background:#F4F6F9;color:#222}
+header{background:#1F4E79;color:#fff;padding:10px 14px;font-weight:bold;font-size:17px} header a{color:#fff;font-weight:normal;font-size:13px;float:right;margin-top:2px}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid #1F4E79;padding:8px 10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button{font:inherit;border:1.5px solid #1F4E79;background:#fff;color:#1F4E79;border-radius:8px;padding:6px 10px;font-size:14px;cursor:pointer}
+button.on{background:#1F4E79;color:#fff} button.play{background:#C00000;border-color:#C00000;color:#fff;min-width:74px;font-weight:bold}
+.time{font-size:13px;color:#555;min-width:92px;text-align:center} input[type=range]{flex:1;min-width:120px}
+.nos{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px} .nos button{padding:3px 0;width:38px;font-size:12px;border-radius:6px}
+.nos button.now{background:#FFF2A3;border-color:#B89A00;color:#222;font-weight:bold} .lab{font-size:12px;color:#1F4E79;font-weight:bold;margin-right:2px}
+.note{font-size:12.5px;color:#555;padding:8px 12px;line-height:1.6}
+.open{display:block;margin:4px 12px 8px;text-align:center;background:#1F4E79;color:#fff;text-decoration:none;padding:10px;border-radius:10px;font-weight:bold}
+iframe{display:block;width:100%;height:calc(100vh - 150px);min-height:480px;border:0;background:#fff}
+</style></head><body>
+<header>英検2級 2026年度 第2回 問題（音声つき）<a href="../">← もどる</a></header>
+<div class="bar">
+ <div class="row">
+  <button class="part on" data-part="1">第1部</button><button class="part" data-part="2">第2部</button>
+  <button id="back">−5秒</button><button class="play" id="play">▶ 再生</button><button id="fwd">＋5秒</button>
+  <button class="sp" data-r="0.8">0.8倍</button><button class="sp on" data-r="1">1倍</button>
+ </div>
+ <div class="row" style="margin-top:6px"><input type="range" id="seek" min="0" max="1000" value="0"><span class="time" id="tm">0:00 / 0:00</span></div>
+ <div class="nos" id="nos"></div>
+</div>
+<div class="note">問題を見ながら、上のボタンで<b>公式音声</b>を再生できます（No. のボタンでその問題の放送から聞けます）。問題PDFが下に出ないとき（スマホなど）は、下の青いボタンで開いてください。<b>音声はこのページで流れ続けます</b>。</div>
+<a class="open" href="https://www.eiken.or.jp/eiken/exam/kakomon/2026-2-1ji_2kyu.pdf" target="_blank" rel="noopener">問題PDFを開く（英検協会）</a>
+<iframe src="https://www.eiken.or.jp/eiken/exam/kakomon/2026-2-1ji_2kyu.pdf#view=FitH" title="問題PDF"></iframe>
+<audio id="au" preload="metadata"></audio>
+<script>
+var AURL="https://media.eiken.or.jp/listening/grade_2/2026-20/2Q-part%d.mp3", Q=[{"no": 1, "part": 1, "s": 109.43}, {"no": 2, "part": 1, "s": 145.38}, {"no": 3, "part": 1, "s": 189.59}, {"no": 4, "part": 1, "s": 233.6}, {"no": 5, "part": 1, "s": 271.58}, {"no": 6, "part": 1, "s": 313.6}, {"no": 7, "part": 1, "s": 360.12}, {"no": 8, "part": 1, "s": 398.96}, {"no": 9, "part": 1, "s": 443.46}, {"no": 10, "part": 1, "s": 499.93}, {"no": 11, "part": 1, "s": 537.45}, {"no": 12, "part": 1, "s": 579.16}, {"no": 13, "part": 1, "s": 618.72}, {"no": 14, "part": 1, "s": 667.07}, {"no": 15, "part": 1, "s": 711.93}, {"no": 16, "part": 2, "s": 32.14}, {"no": 17, "part": 2, "s": 75.46}, {"no": 18, "part": 2, "s": 119.99}, {"no": 19, "part": 2, "s": 170.04}, {"no": 20, "part": 2, "s": 219.21}, {"no": 21, "part": 2, "s": 267.77}, {"no": 22, "part": 2, "s": 316.17}, {"no": 23, "part": 2, "s": 358.87}, {"no": 24, "part": 2, "s": 405.28}, {"no": 25, "part": 2, "s": 452.47}, {"no": 26, "part": 2, "s": 499.65}, {"no": 27, "part": 2, "s": 546.21}, {"no": 28, "part": 2, "s": 588.83}, {"no": 29, "part": 2, "s": 640.34}, {"no": 30, "part": 2, "s": 686.36}], part=1, au=document.getElementById('au');
+function fmt(t){t=Math.max(0,t|0);return (t/60|0)+':'+('0'+t%60).slice(-2)}
+function setPart(p,keep){part=p;au.src=AURL.replace('%d',p);document.querySelectorAll('.part').forEach(b=>b.classList.toggle('on',+b.dataset.part==p));au.playbackRate=rate}
+var rate=1; setPart(1);
+var nos=document.getElementById('nos');
+nos.innerHTML='<span class="lab">第1部</span>'+Q.filter(q=>q.part==1).map(q=>'<button data-no="'+q.no+'">'+q.no+'</button>').join('')+
+ '<span class="lab" style="margin-left:6px">第2部</span>'+Q.filter(q=>q.part==2).map(q=>'<button data-no="'+q.no+'">'+q.no+'</button>').join('');
+function jump(q){var go=function(){au.currentTime=q.s;au.play()}; if(part!=q.part){setPart(q.part);au.addEventListener('loadedmetadata',go,{once:true})} else go()}
+nos.onclick=function(e){var n=e.target.dataset.no;if(n)jump(Q.find(q=>q.no==n))};
+document.querySelectorAll('.part').forEach(b=>b.onclick=function(){setPart(+b.dataset.part)});
+document.querySelectorAll('.sp').forEach(b=>b.onclick=function(){rate=+b.dataset.r;au.playbackRate=rate;document.querySelectorAll('.sp').forEach(x=>x.classList.toggle('on',x==b))});
+document.getElementById('play').onclick=function(){au.paused?au.play():au.pause()};
+document.getElementById('back').onclick=function(){au.currentTime=Math.max(0,au.currentTime-5)};
+document.getElementById('fwd').onclick=function(){au.currentTime=au.currentTime+5};
+var seek=document.getElementById('seek'),tm=document.getElementById('tm'),pl=document.getElementById('play');
+seek.oninput=function(){if(au.duration)au.currentTime=au.duration*seek.value/1000};
+au.onplay=au.onpause=function(){pl.textContent=au.paused?'▶ 再生':'❚❚ 停止'};
+au.ontimeupdate=function(){if(au.duration){seek.value=au.currentTime/au.duration*1000;tm.textContent=fmt(au.currentTime)+' / '+fmt(au.duration)}
+ var cur=null;Q.forEach(q=>{if(q.part==part&&au.currentTime>=q.s)cur=q.no});
+ nos.querySelectorAll('button').forEach(b=>b.classList.toggle('now',b.dataset.no==cur))};
+</script></body></html>
