@@ -87,6 +87,14 @@
        "title": "2026年度 リーディング",
        "links": [
         {
+         "label": "問題と解説を切りかえて見る",
+         "url": "mondai/kyotsu-2026-eigo-reading.html"
+        },
+        {
+         "label": "くわしい解説",
+         "url": "kaisetsu/kyotsu-2026-eigo-reading.pdf"
+        },
+        {
          "label": "問題",
          "url": "https://www.toshin.com/kyotsutest/data/3533/reading.pdf"
         },
@@ -98,7 +106,8 @@
          "label": "解説",
          "url": "https://www.toshin.com/kyotsutest/data/3755/reading.pdf"
         }
-       ]
+       ],
+       "note": "「切りかえて見る」は問番号を押すと、問題（東進の公開PDF）と自作のくわしい解説の両方がその問のページに動き、ボタン1つで問題⇔解説を切りかえられます。"
       },
       {
        "title": "2026年度 リスニング",
