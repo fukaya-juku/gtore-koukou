@@ -353,35 +353,35 @@
      "groups": [
       {
        "title": "2026年度 総合型選抜（基礎学力テスト型）",
-       "note": "解答は英語・国語・数学の3科目で1つのPDFです。大学の公開資料に解説はありません。",
+       "note": "「並べて見る」は問題の番号を押すと、問題（大学公式）と解説のそのページが並んで出ます。解答PDFは大学公式のもので、他の科目の答えも入っています。",
        "links": [
+        {
+         "label": "英語 問題と解説を並べて見る",
+         "url": "mondai/daito-2026-eigo.html"
+        },
         {
          "label": "英語 くわしい解説",
          "url": "kaisetsu/daito-2026-eigo.pdf"
+        },
+        {
+         "label": "国語 問題と解説を並べて見る",
+         "url": "mondai/daito-2026-kokugo.html"
         },
         {
          "label": "国語 くわしい解説",
          "url": "kaisetsu/daito-2026-kokugo.pdf"
         },
         {
-         "label": "数学 くわしい解説",
-         "url": "kaisetsu/daito-2026-sugaku.pdf"
+         "label": "英語 問題",
+         "url": "https://assets.daito.ac.jp/articles/6704/dba1ab11-70c5-4ea6-b938-e41f878a4fe8.pdf"
         },
         {
          "label": "国語 問題",
          "url": "https://assets.daito.ac.jp/articles/6704/087fb944-f06f-4904-8413-3336033f70ef.pdf"
         },
         {
-         "label": "英語 問題",
-         "url": "https://assets.daito.ac.jp/articles/6704/dba1ab11-70c5-4ea6-b938-e41f878a4fe8.pdf"
-        },
-        {
-         "label": "解答（3科目）",
+         "label": "解答",
          "url": "https://assets.daito.ac.jp/articles/6704/598bb483-66fa-4e9e-a7da-f617ff3dedaa.pdf"
-        },
-        {
-         "label": "数学 問題",
-         "url": "https://assets.daito.ac.jp/articles/6704/00746d8d-395a-4091-bed9-f4198dd0a5dc.pdf"
         }
        ]
       },
@@ -408,7 +408,7 @@
      "id": "eiken2",
      "title": "英検2級",
      "sub": "公式の直近3回",
-     "memo": "問題・リスニング原稿・音声・解答は英検協会の公式、解説は外部サイト（全問解説）です。",
+     "memo": "問題と音声は英検協会の公式です。「問題（音声つき）」のページで、音声を流しながら問題と解説を切りかえられます。「解説（全問）」は外部サイトです。",
      "source": "日本英語検定協会",
      "groups": [
       {
@@ -437,22 +437,6 @@
         {
          "label": "解説（全問）",
          "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202602"
-        },
-        {
-         "label": "リスニング原稿",
-         "url": "https://www.eiken.or.jp/eiken/exam/kakomon/2026-2-1ji_2kyuscript.pdf"
-        },
-        {
-         "label": "音声 第1部",
-         "url": "https://media.eiken.or.jp/listening/grade_2/2026-20/2Q-part1.mp3"
-        },
-        {
-         "label": "音声 第2部",
-         "url": "https://media.eiken.or.jp/listening/grade_2/2026-20/2Q-part2.mp3"
-        },
-        {
-         "label": "解答",
-         "url": "https://www.eiken.or.jp/eiken/result/pdf/202602F2kyu.pdf"
         }
        ]
       },
@@ -482,22 +466,6 @@
         {
          "label": "解説（全問）",
          "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202601"
-        },
-        {
-         "label": "リスニング原稿",
-         "url": "https://www.eiken.or.jp/eiken/exam/kakomon/2026-1-1ji_2kyuscript.pdf"
-        },
-        {
-         "label": "音声 第1部",
-         "url": "https://media.eiken.or.jp/listening/grade_2/2026_01/2Q-part1.mp3"
-        },
-        {
-         "label": "音声 第2部",
-         "url": "https://media.eiken.or.jp/listening/grade_2/2026_01/2Q-part2.mp3"
-        },
-        {
-         "label": "解答",
-         "url": "https://www.eiken.or.jp/eiken/result/pdf/202601F2kyu.pdf"
         }
        ]
       },
@@ -527,22 +495,6 @@
         {
          "label": "解説（全問）",
          "url": "https://eleschool-compass.com/english/englishstudy/eiken2-kakomon-kaisetsu.html#k202503"
-        },
-        {
-         "label": "リスニング原稿",
-         "url": "https://www.eiken.or.jp/eiken/exam/kakomon/2025-3-1ji-2kyuscript.pdf"
-        },
-        {
-         "label": "音声 第1部",
-         "url": "https://media.eiken.or.jp/listening/grade_2/2025-30/2Q-part1.mp3"
-        },
-        {
-         "label": "音声 第2部",
-         "url": "https://media.eiken.or.jp/listening/grade_2/2025-30/2Q-part2.mp3"
-        },
-        {
-         "label": "解答",
-         "url": "https://www.eiken.or.jp/eiken/result/pdf/202503F2kyu.pdf"
         }
        ]
       }
