@@ -56,7 +56,8 @@ h2{font-size:19px;margin:0 0 10px;color:var(--navy)}
 .ch.ng{border-color:var(--ng);background:#fde8e6}.ch.ng .no{background:var(--ng)}
 .pr{display:block;font-family:var(--font);font-size:14px;font-weight:700;color:#7a4b00;margin-top:3px}
 .pr b{font-family:Georgia,serif;font-size:16px;color:var(--navy);margin-right:6px}
-.pr .kn{background:#FFF3C4;border-radius:6px;padding:0 6px}
+.pr .kn{background:#FFF3C4;border-radius:6px;padding:0 6px;font-weight:500}
+.pr .kn b.st{font-family:var(--font);font-size:inherit;color:#C00000;font-weight:900;margin:0}
 .say{border:none;background:none;font-size:18px;cursor:pointer;padding:0 4px;vertical-align:middle}
 .ch .chb{display:block}
 .ch:disabled{cursor:default;opacity:1}
@@ -182,9 +183,10 @@ const red=s=>s.replace(/\{\{(.+?)\}\}/g,'<span class="r">$1</span>');
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
 const top=()=>window.scrollTo({top:0,behavior:'smooth'});
 const KN=window.EIKEN2KANA||{};
-const kana=e=>KN[e]||'';
+const kana=e=>(KN[e]||'').replace(/[\[\]]/g,'');
+const kanaH=e=>esc(KN[e]||'').replace(/\[(.+?)\]/g,'<b class="st">$1</b>');
 const say=e=>{try{const u=new SpeechSynthesisUtterance(String(e).replace(/[～~]/g,' ').replace(/one's/g,'your'));u.lang='en-US';u.rate=0.85;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(_){}};
-const prn=(e,withEn)=>`<span class="pr">${withEn?`<b>${esc(e)}</b>`:''}${kana(e)?`<span class="kn">${esc(kana(e))}</span>`:''}<span class="say" role="button" data-say="${esc(e)}">🔊</span></span>`;
+const prn=(e,withEn)=>`<span class="pr">${withEn?`<b>${esc(e)}</b>`:''}${kana(e)?`<span class="kn">${kanaH(e)}</span>`:''}<span class="say" role="button" data-say="${esc(e)}">🔊</span></span>`;
 document.addEventListener('click',ev=>{const t=ev.target.closest('[data-say]');if(t){ev.stopPropagation();say(t.dataset.say);}},true);
 const kind=k=>`<span class="kind ${k}">${k}</span>`;
 function sentHTML(q,fill){
@@ -287,7 +289,7 @@ function learn(){
         ${q.why?`<div class="bub">${q.why}</div>`:''}</div>
       <div class="sec"><div class="cap">選択肢の意味</div><table class="ox">${rows}</table></div>
       ${q.miss?`<div class="sec"><div class="miss">${q.miss}</div></div>`:''}
-      <div class="sec"><div class="cap">覚えるべき単語</div><div class="words">${q.w.map(w=>`<span class="wd"><b>${esc(w[0])}</b>${kana(w[0])?`<span style="color:#7a4b00;font-size:12px">［${esc(kana(w[0]))}］</span>`:''}${esc(w[1])}</span>`).join('')}</div></div>`;
+      <div class="sec"><div class="cap">覚えるべき単語</div><div class="words">${q.w.map(w=>`<span class="wd"><b>${esc(w[0])}</b>${kana(w[0])?`<span style="color:#7a4b00;font-size:12px">［${kanaH(w[0])}］</span>`:''}${esc(w[1])}</span>`).join('')}</div></div>`;
   }
   function deep(q,k){
     const a=q.chs[q.a-1][0];
@@ -387,7 +389,7 @@ function check(){
     }
     v.innerHTML=`<div class="card res fade"><h2>${round>1?'再テスト 結果':'結果'}</h2><div class="sc">${ok}<small> / ${n}問</small></div>
       <p>まちがえた <b>${wrong.length}問</b> を覚えよう。</p></div>
-      <div class="card fade"><ul class="lst">${wrong.map(w=>`<li><span class="m" style="color:var(--ng)">×</span><span class="e">${esc(w.en)}</span><span style="font-size:15px">${esc(w.ja)}<br><span style="color:#7a4b00;font-size:13px">${esc(kana(w.en))}</span></span></li>`).join('')}</ul>
+      <div class="card fade"><ul class="lst">${wrong.map(w=>`<li><span class="m" style="color:var(--ng)">×</span><span class="e">${esc(w.en)}</span><span style="font-size:15px">${esc(w.ja)}<br><span style="color:#7a4b00;font-size:13px">${kanaH(w.en)}</span></span></li>`).join('')}</ul>
       <button class="big red" id="mm">まちがえた問題を覚えよう（${wrong.length}問）</button></div>`;
     v.querySelector('#mm').onclick=()=>memo(wrong.slice(),0);
     top();
