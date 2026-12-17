@@ -95,6 +95,10 @@
          "url": "kaisetsu/kyotsu-2026-eigo-reading.pdf"
         },
         {
+         "label": "やさしい解説",
+         "url": "kaisetsu/kyotsu-2026-eigo-reading-yasashii.pdf"
+        },
+        {
          "label": "問題",
          "url": "https://www.toshin.com/kyotsutest/data/3533/reading.pdf"
         },
@@ -107,7 +111,7 @@
          "url": "https://www.toshin.com/kyotsutest/data/3755/reading.pdf"
         }
        ],
-       "note": "「切りかえて見る」は問番号を押すと、問題（東進の公開PDF）と自作のくわしい解説の両方がその問のページに動き、ボタン1つで問題⇔解説を切りかえられます。"
+       "note": "「切りかえて見る」は問番号を押すと、問題（東進の公開PDF）と自作のくわしい解説の両方がその問のページに動き、ボタン1つで問題⇔解説を切りかえられます。くわしい解説がむずかしいときは「やさしい解説」（中学生の言葉と絵・図、カギの英語に読み方つき）を見てください。"
       },
       {
        "title": "2026年度 リスニング",
