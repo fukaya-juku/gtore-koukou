@@ -7,8 +7,8 @@ header{background:#1F4E79;color:#fff;padding:10px 14px;font-weight:bold;font-siz
 .lab{font-size:12.5px;font-weight:bold;color:#1F4E79;min-width:118px}
 .row button{font:inherit;border:1.5px solid #1F4E79;background:#fff;color:#1F4E79;border-radius:7px;padding:3px 6px;min-width:40px;font-size:12.5px;cursor:pointer}
 .row button.on{background:#1F4E79;color:#fff}
-.tabs{display:flex;gap:6px;margin:6px 0 2px} .tabs button{flex:1;font:inherit;padding:9px 4px;font-weight:bold;font-size:15px;border-radius:10px;border:2px solid #C00000;background:#fff;color:#C00000;cursor:pointer}
-.tabs button.on{background:#C00000;color:#fff}
+.tabs{display:flex;gap:6px;margin:6px 0 2px} .tabs button{flex:1;white-space:nowrap;font:inherit;padding:9px 4px;font-weight:bold;font-size:15px;border-radius:10px;border:2px solid #C00000;background:#fff;color:#C00000;cursor:pointer}
+.tabs button.on{background:#C00000;color:#fff} .tabs button[data-v=y]{border-color:#2E8B57;color:#2E8B57} .tabs button[data-v=y].on{background:#2E8B57;color:#fff}
 .note{font-size:12.5px;color:#555;padding:6px 12px;line-height:1.6}
 .open{display:block;margin:4px 12px 6px;text-align:center;background:#fff;color:#1F4E79;border:1.5px solid #1F4E79;text-decoration:none;padding:6px;border-radius:10px;font-size:13px;font-weight:bold}
 iframe{display:block;width:100%;height:calc(100vh - 120px);min-height:480px;border:0;background:#fff} .hide{display:none}
@@ -21,27 +21,30 @@ iframe{display:block;width:100%;height:calc(100vh - 120px);min-height:480px;bord
  <div class="row"><span class="lab">第4問 日本の経済と政治</span><button data-n="4-本">本文</button> <button data-n="4-1">問1</button> <button data-n="4-2">問2</button> <button data-n="4-3">問3</button> <button data-n="4-4">問4</button> <button data-n="4-5">問5</button> <button data-n="4-6">問6</button> </div>
  <div class="row"><span class="lab">第5問 人口減少と地方自治</span><button data-n="5-本">本文</button> <button data-n="5-1">問1</button> <button data-n="5-2">問2</button> <button data-n="5-3">問3</button> <button data-n="5-4">問4</button> <button data-n="5-5">問5</button> <button data-n="5-6">問6</button> </div>
  <div class="row"><span class="lab">第6問 SDGsと地球規模の課題</span><button data-n="6-本">本文</button> <button data-n="6-1">問1</button> <button data-n="6-2">問2</button> <button data-n="6-3">問3</button> <button data-n="6-4">問4</button> <button data-n="6-5">問5</button> <button data-n="6-6">問6</button> </div>
- <div class="tabs"><button class="vw on" data-v="q">問題</button><button class="vw" data-v="k">くわしい解説</button></div>
+ <div class="tabs"><button class="vw on" data-v="q">問題</button><button class="vw" data-v="k">くわしい解説</button><button class="vw" data-v="y">やさしい解説</button></div>
 </div>
-<div class="note">問番号を押すと、<b>問題（東進の公開PDF）</b>と<b>くわしい解説</b>の両方がその問のページに動きます。赤いボタンで<b>問題 ⇔ 解説</b>を切りかえられます。「本文」は大問の本文（解説ではこの大問で聞かれることの一覧）です。PDFが出ないとき（スマホなど）は「別タブで開く」を使ってください。</div>
+<div class="note">問番号を押すと、<b>問題（東進の公開PDF）</b>と<b>くわしい解説</b>の両方がその問のページに動きます。赤いボタンで<b>問題 ⇔ 解説</b>を切りかえられます。くわしい解説がむずかしいときは、緑の<b>やさしい解説</b>（中学生の言葉と絵で説明）を見てください。「本文」は大問の本文（解説ではこの大問で聞かれることの一覧）です。PDFが出ないとき（スマホなど）は「別タブで開く」を使ってください。</div>
 <a class="open" id="open" target="_blank" rel="noopener">別タブで開く</a>
 <iframe id="fq" title="問題"></iframe>
 <iframe id="fk" class="hide" title="くわしい解説"></iframe>
+<iframe id="fy" class="hide" title="やさしい解説"></iframe>
 <script>
 var PQ="https://www.toshin.com/kyotsutest/data/3546/koukyou-keizai.pdf";
 var PK="../kaisetsu/kyotsu-2026-seikei.pdf";
-var M={"1-本": [3, 1], "1-1": [3, 1], "1-2": [4, 2], "1-3": [5, 2], "1-4": [6, 3], "2-本": [7, 4], "2-1": [7, 4], "2-2": [9, 5], "2-3": [11, 6], "2-4": [12, 7], "3-本": [13, 8], "3-1": [14, 8], "3-2": [15, 9], "3-3": [16, 9], "3-4": [17, 10], "3-5": [18, 10], "3-6": [19, 11], "4-本": [21, 12], "4-1": [22, 12], "4-2": [23, 12], "4-3": [24, 13], "4-4": [25, 13], "4-5": [26, 14], "4-6": [27, 14], "5-本": [29, 16], "5-1": [30, 16], "5-2": [31, 17], "5-3": [32, 17], "5-4": [32, 18], "5-5": [33, 18], "5-6": [34, 19], "6-本": [35, 20], "6-1": [35, 20], "6-2": [36, 21], "6-3": [37, 21], "6-4": [40, 22], "6-5": [41, 23], "6-6": [42, 23]};
-var cur="1-\u672c",v="q",cq=0,ck=0;
+var PY="../kaisetsu/kyotsu-2026-seikei-yasashii.pdf";
+var M={"1-本": [3, 1, 1], "1-1": [3, 1, 1], "1-2": [4, 2, 1], "1-3": [5, 2, 2], "1-4": [6, 3, 2], "2-本": [7, 4, 4], "2-1": [7, 4, 4], "2-2": [9, 5, 4], "2-3": [11, 6, 5], "2-4": [12, 7, 5], "3-本": [13, 8, 6], "3-1": [14, 8, 6], "3-2": [15, 9, 6], "3-3": [16, 9, 6], "3-4": [17, 10, 7], "3-5": [18, 10, 7], "3-6": [19, 11, 8], "4-本": [21, 12, 9], "4-1": [22, 12, 9], "4-2": [23, 12, 9], "4-3": [24, 13, 9], "4-4": [25, 13, 10], "4-5": [26, 14, 10], "4-6": [27, 14, 11], "5-本": [29, 16, 12], "5-1": [30, 16, 12], "5-2": [31, 17, 12], "5-3": [32, 17, 12], "5-4": [32, 18, 13], "5-5": [33, 18, 13], "5-6": [34, 19, 14], "6-本": [35, 20, 15], "6-1": [35, 20, 15], "6-2": [36, 21, 15], "6-3": [37, 21, 15], "6-4": [40, 22, 16], "6-5": [41, 23, 16], "6-6": [42, 23, 17]};
+var cur="1-\u672c",v="q",cq=0,ck=0,cy=0;
 function load(){var m=M[cur];
  if(v=="q"&&cq!=m[0]){document.getElementById('fq').src=PQ+"?p="+m[0]+"#page="+m[0];cq=m[0]}
  if(v=="k"&&ck!=m[1]){document.getElementById('fk').src=PK+"?p="+m[1]+"#page="+m[1];ck=m[1]}
- var o=document.getElementById('open');o.href=(v=="q"?PQ+"#page="+m[0]:PK+"#page="+m[1]);o.textContent=(v=="q"?"問題PDFを別タブで開く（東進）":"くわしい解説を別タブで開く");}
+ if(v=="y"&&cy!=m[2]){document.getElementById('fy').src=PY+"?p="+m[2]+"#page="+m[2];cy=m[2]}
+ var o=document.getElementById('open');o.href=(v=="q"?PQ+"#page="+m[0]:v=="k"?PK+"#page="+m[1]:PY+"#page="+m[2]);o.textContent=(v=="q"?"問題PDFを別タブで開く（東進）":v=="k"?"くわしい解説を別タブで開く":"やさしい解説を別タブで開く");}
 function show(n){cur=n;
  document.querySelectorAll('.row button').forEach(function(b){b.classList.toggle('on',b.dataset.n==n)});
  history.replaceState(null,"","#q"+n);load();}
 document.querySelectorAll('.vw').forEach(function(b){b.onclick=function(){v=b.dataset.v;
  document.querySelectorAll('.vw').forEach(function(x){x.classList.toggle('on',x==b)});
- document.getElementById('fq').classList.toggle('hide',v!='q');document.getElementById('fk').classList.toggle('hide',v!='k');load();}});
+ document.getElementById('fq').classList.toggle('hide',v!='q');document.getElementById('fk').classList.toggle('hide',v!='k');document.getElementById('fy').classList.toggle('hide',v!='y');load();}});
 document.querySelector('.bar').addEventListener('click',function(e){if(e.target.dataset.n)show(e.target.dataset.n)});
 var h=decodeURIComponent((location.hash.match(/q(.+)/)||[])[1]||"");show(M[h]?h:cur);
 </script></body></html>
