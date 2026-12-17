@@ -27,17 +27,17 @@ iframe{display:block;width:100%;height:calc(100vh - 230px);min-height:460px;bord
  <div class="row"><span class="lab">Ⅴ 裁判・消費者</span><button data-n="20">20</button> <button data-n="21">21</button> <button data-n="22">22</button> <button data-n="23">23</button> <button data-n="24">24</button> <button data-n="25">25</button> <button data-n="26">26</button> </div>
  <div class="row"><span class="lab">Ⅵ 企業</span><button data-n="27">27</button> <button data-n="28">28</button> <button data-n="29">29</button> <button data-n="30">30</button> <button data-n="31">31</button> <button data-n="32">32</button> <button data-n="33">33</button> </div>
  <div class="row"><span class="lab">Ⅶ 国際経済</span><button data-n="34">34</button> <button data-n="35">35</button> <button data-n="36">36</button> <button data-n="37">37</button> <button data-n="38">38</button> <button data-n="39">39</button> <button data-n="40">40</button> </div>
- <div class="vw" id="vw"><button data-v="q">問題</button><button data-v="k">くわしい解説</button><button data-v="s">⇔ 並べる</button></div>
+ <div class="vw" id="vw"><button data-v="q">問題</button><button data-v="k">くわしい解説</button><button class="y" data-v="y">やさしい解説</button><button data-v="s">⇔ 並べる</button></div>
 </div>
-<div class="note">番号を押すと、その問題のページが出ます。<b>「問題」「くわしい解説」のボタンで切りかえても、同じ問題番号のページが出ます</b>。「⇔ 並べる」で問題と解説を横に並べます（スマホでは上下）。PDFが出ないときは「別タブで開く」を使ってください。問題PDFには他の科目も入っています（政治・経済は66〜81ページ）。</div>
+<div class="note">番号を押すと、その問題のページが出ます。<b>「問題」「くわしい解説」「やさしい解説」のボタンで切りかえても、同じ問題番号のページが出ます</b>。「⇔ 並べる」で問題と解説を横に並べます（スマホでは上下）。PDFが出ないときは「別タブで開く」を使ってください。問題PDFには他の科目も入っています（政治・経済は66〜81ページ）。</div>
 <div class="wrap">
  <div class="pane" id="pq"><h2>問題（日大公式）<a id="oq" target="_blank" rel="noopener">別タブで開く</a></h2><iframe id="fq" title="問題"></iframe></div>
  <div class="pane" id="pk"><h2>くわしい解説<a id="ok" target="_blank" rel="noopener">別タブで開く</a></h2><iframe id="fk" title="くわしい解説"></iframe></div>
  <div class="pane" id="py"><h2 style="color:#2E8B57">やさしい解説<a id="oy" target="_blank" rel="noopener" style="color:#2E8B57">別タブで開く</a></h2><iframe id="fy" title="やさしい解説"></iframe></div>
 </div>
 <script>
-var P={q:"https://chs.nihon-u.ac.jp/wp-content/uploads/2026/06/A4-地理歴史・公民・数学・情報.pdf",k:"../kaisetsu/nichidai-2026-seikei.pdf",y:null};
-var M={"1": [66, 2], "2": [66, 3], "3": [67, 4], "4": [67, 5], "5": [68, 6], "6": [69, 7], "7": [70, 8], "8": [70, 9], "9": [71, 11], "10": [71, 12], "11": [72, 13], "12": [72, 13], "13": [73, 15], "14": [74, 16], "15": [74, 17], "16": [74, 18], "17": [74, 18], "18": [75, 19], "19": [75, 20], "20": [76, 22], "21": [76, 23], "22": [76, 23], "23": [77, 24], "24": [77, 25], "25": [77, 26], "26": [77, 26], "27": [78, 28], "28": [78, 29], "29": [79, 30], "30": [79, 30], "31": [79, 31], "32": [79, 32], "33": [79, 32], "34": [80, 34], "35": [80, 35], "36": [81, 36], "37": [81, 36], "38": [81, 37], "39": [81, 38], "40": [81, 38]}, FIRST="1";
+var P={q:"https://chs.nihon-u.ac.jp/wp-content/uploads/2026/06/A4-地理歴史・公民・数学・情報.pdf",k:"../kaisetsu/nichidai-2026-seikei.pdf",y:"../kaisetsu/nichidai-2026-seikei-yasashii.pdf"};
+var M={"1": [66, 2, 1], "2": [66, 3, 2], "3": [67, 4, 3], "4": [67, 5, 4], "5": [68, 6, 5], "6": [69, 7, 6], "7": [70, 8, 7], "8": [70, 9, 8], "9": [71, 11, 9], "10": [71, 12, 10], "11": [72, 13, 10], "12": [72, 13, 11], "13": [73, 15, 12], "14": [74, 16, 13], "15": [74, 17, 13], "16": [74, 18, 14], "17": [74, 18, 15], "18": [75, 19, 15], "19": [75, 20, 16], "20": [76, 22, 17], "21": [76, 23, 17], "22": [76, 23, 18], "23": [77, 24, 18], "24": [77, 25, 19], "25": [77, 26, 19], "26": [77, 26, 20], "27": [78, 28, 21], "28": [78, 29, 22], "29": [79, 30, 22], "30": [79, 30, 23], "31": [79, 31, 24], "32": [79, 32, 24], "33": [79, 32, 25], "34": [80, 34, 26], "35": [80, 35, 26], "36": [81, 36, 27], "37": [81, 36, 27], "38": [81, 37, 28], "39": [81, 38, 28], "40": [81, 38, 29]}, FIRST="1";
 var n=null, view=(window.innerWidth>820?"s":"q"), side="k", cur={q:0,k:0,y:0};
 function pg(w){var m=M[n];return w=="q"?m[0]:w=="k"?m[1]:(m[2]||1)}
 function render(){

@@ -22,17 +22,17 @@ iframe{display:block;width:100%;height:calc(100vh - 230px);min-height:460px;bord
 <div class="bar">
  <div class="row"><span class="lab">I 会話文</span><button data-n="1">1</button> <button data-n="2">2</button> <button data-n="3">3</button> <button data-n="4">4</button> <button data-n="5">5</button> <button data-n="6">6</button> <button data-n="7">7</button> </div>
  <div class="row"><span class="lab">II 文法・語法</span><button data-n="8">8</button> <button data-n="9">9</button> <button data-n="10">10</button> <button data-n="11">11</button> <button data-n="12">12</button> <button data-n="13">13</button> <button data-n="14">14</button> <button data-n="15">15</button> </div>
- <div class="vw" id="vw"><button data-v="q">問題</button><button data-v="k">くわしい解説</button><button data-v="s">⇔ 並べる</button></div>
+ <div class="vw" id="vw"><button data-v="q">問題</button><button data-v="k">くわしい解説</button><button class="y" data-v="y">やさしい解説</button><button data-v="s">⇔ 並べる</button></div>
 </div>
-<div class="note">番号を押すと、その問題のページが出ます。<b>「問題」「くわしい解説」のボタンで切りかえても、同じ問題番号のページが出ます</b>。「⇔ 並べる」で問題と解説を横に並べます（スマホでは上下）。PDFが出ないときは「別タブで開く」を使ってください。III〜Vは大学公開PDFの本文が黒くぬられているため、解説はI・IIだけです。</div>
+<div class="note">番号を押すと、その問題のページが出ます。<b>「問題」「くわしい解説」「やさしい解説」のボタンで切りかえても、同じ問題番号のページが出ます</b>。「⇔ 並べる」で問題と解説を横に並べます（スマホでは上下）。PDFが出ないときは「別タブで開く」を使ってください。III〜Vは大学公開PDFの本文が黒くぬられているため、解説はI・IIだけです。</div>
 <div class="wrap">
  <div class="pane" id="pq"><h2>問題（日大公式）<a id="oq" target="_blank" rel="noopener">別タブで開く</a></h2><iframe id="fq" title="問題"></iframe></div>
  <div class="pane" id="pk"><h2>くわしい解説<a id="ok" target="_blank" rel="noopener">別タブで開く</a></h2><iframe id="fk" title="くわしい解説"></iframe></div>
  <div class="pane" id="py"><h2 style="color:#2E8B57">やさしい解説<a id="oy" target="_blank" rel="noopener" style="color:#2E8B57">別タブで開く</a></h2><iframe id="fy" title="やさしい解説"></iframe></div>
 </div>
 <script>
-var P={q:"https://chs.nihon-u.ac.jp/wp-content/uploads/2026/06/A4-英語（人文・社会系）.pdf",k:"../kaisetsu/nichidai-2026-eigo.pdf",y:null};
-var M={"1": [2, 2], "2": [2, 2], "3": [2, 3], "4": [2, 3], "5": [2, 3], "6": [2, 4], "7": [2, 4], "8": [3, 6], "9": [3, 6], "10": [3, 7], "11": [3, 7], "12": [3, 7], "13": [3, 8], "14": [3, 8], "15": [3, 9]}, FIRST="1";
+var P={q:"https://chs.nihon-u.ac.jp/wp-content/uploads/2026/06/A4-英語（人文・社会系）.pdf",k:"../kaisetsu/nichidai-2026-eigo.pdf",y:"../kaisetsu/nichidai-2026-eigo-yasashii.pdf"};
+var M={"1": [2, 2, 2], "2": [2, 2, 3], "3": [2, 3, 4], "4": [2, 3, 5], "5": [2, 3, 6], "6": [2, 4, 6], "7": [2, 4, 7], "8": [3, 6, 8], "9": [3, 6, 8], "10": [3, 7, 9], "11": [3, 7, 9], "12": [3, 7, 10], "13": [3, 8, 10], "14": [3, 8, 11], "15": [3, 9, 11]}, FIRST="1";
 var n=null, view=(window.innerWidth>820?"s":"q"), side="k", cur={q:0,k:0,y:0};
 function pg(w){var m=M[n];return w=="q"?m[0]:w=="k"?m[1]:(m[2]||1)}
 function render(){

@@ -328,6 +328,10 @@
          "url": "kaisetsu/nichidai-2026-eigo.pdf"
         },
         {
+         "label": "やさしい解説",
+         "url": "kaisetsu/nichidai-2026-eigo-yasashii.pdf"
+        },
+        {
          "label": "問題",
          "url": "https://chs.nihon-u.ac.jp/wp-content/uploads/2026/06/A4-英語（人文・社会系）.pdf"
         },
@@ -352,6 +356,10 @@
         {
          "label": "くわしい解説（全40問）",
          "url": "kaisetsu/nichidai-2026-seikei.pdf"
+        },
+        {
+         "label": "やさしい解説",
+         "url": "kaisetsu/nichidai-2026-seikei-yasashii.pdf"
         },
         {
          "label": "問題",
@@ -398,12 +406,20 @@
          "url": "kaisetsu/daito-2026-eigo.pdf"
         },
         {
+         "label": "英語 やさしい解説",
+         "url": "kaisetsu/daito-2026-eigo-yasashii.pdf"
+        },
+        {
          "label": "国語 問題と解説を並べて見る",
          "url": "mondai/daito-2026-kokugo.html"
         },
         {
          "label": "国語 くわしい解説",
          "url": "kaisetsu/daito-2026-kokugo.pdf"
+        },
+        {
+         "label": "国語 やさしい解説",
+         "url": "kaisetsu/daito-2026-kokugo-yasashii.pdf"
         },
         {
          "label": "英語 問題",
