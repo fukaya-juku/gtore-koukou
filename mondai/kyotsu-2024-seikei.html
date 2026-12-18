@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共通テスト 2024 政治・経済 問題と解説</title><style>
+*{box-sizing:border-box} body{margin:0;font-family:"BIZ UDPGothic","Hiragino Maru Gothic ProN","Meiryo",sans-serif;background:#F4F6F9;color:#222}
+header{background:#1F4E79;color:#fff;padding:10px 14px;font-weight:bold;font-size:17px} header a{color:#fff;font-weight:normal;font-size:13px;float:right;margin-top:2px}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid #1F4E79;padding:6px 10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.row{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:2px 0}
+.lab{font-size:12.5px;font-weight:bold;color:#1F4E79;min-width:118px}
+.row button{font:inherit;border:1.5px solid #1F4E79;background:#fff;color:#1F4E79;border-radius:7px;padding:3px 6px;min-width:40px;font-size:12.5px;cursor:pointer}
+.row button.on{background:#1F4E79;color:#fff}
+.tabs{display:flex;gap:6px;margin:6px 0 2px} .tabs button{flex:1;white-space:nowrap;font:inherit;padding:9px 4px;font-weight:bold;font-size:15px;border-radius:10px;border:2px solid #C00000;background:#fff;color:#C00000;cursor:pointer}
+.tabs button.on{background:#C00000;color:#fff} .tabs button[data-v=y]{border-color:#2E8B57;color:#2E8B57} .tabs button[data-v=y].on{background:#2E8B57;color:#fff}
+.note{font-size:12.5px;color:#555;padding:6px 12px;line-height:1.6}
+.open{display:block;margin:4px 12px 6px;text-align:center;background:#fff;color:#1F4E79;border:1.5px solid #1F4E79;text-decoration:none;padding:6px;border-radius:10px;font-size:13px;font-weight:bold}
+iframe{display:block;width:100%;height:calc(100vh - 120px);min-height:480px;border:0;background:#fff} .hide{display:none}
+</style></head><body>
+<header>共通テスト 2024 政治・経済 問題と解説<a href="../#/kyotsu/seikei">← もどる</a></header>
+<div class="bar">
+ <div class="row"><span class="lab">第1問 成人年齢と生活</span><button data-n="1-本">本文</button> <button data-n="1-1">問1</button> <button data-n="1-2">問2</button> <button data-n="1-3">問3</button> <button data-n="1-4">問4</button> <button data-n="1-5">問5</button> <button data-n="1-6">問6</button> <button data-n="1-7">問7</button> <button data-n="1-8">問8</button> </div>
+ <div class="row"><span class="lab">第2問 団体・集団の働き</span><button data-n="2-本">本文</button> <button data-n="2-1">問1</button> <button data-n="2-2">問2</button> <button data-n="2-3">問3</button> <button data-n="2-4">問4</button> <button data-n="2-5">問5</button> <button data-n="2-6">問6</button> <button data-n="2-7">問7</button> <button data-n="2-8">問8</button> </div>
+ <div class="row"><span class="lab">第3問 経済成長とグローバル化</span><button data-n="3-本">本文</button> <button data-n="3-1">問1</button> <button data-n="3-2">問2</button> <button data-n="3-3">問3</button> <button data-n="3-4">問4</button> <button data-n="3-5">問5</button> <button data-n="3-6">問6</button> <button data-n="3-7">問7</button> <button data-n="3-8">問8</button> </div>
+ <div class="row"><span class="lab">第4問 国際社会と日本</span><button data-n="4-本">本文</button> <button data-n="4-1">問1</button> <button data-n="4-2">問2</button> <button data-n="4-3">問3</button> <button data-n="4-4">問4</button> <button data-n="4-5">問5</button> <button data-n="4-6">問6</button> </div>
+ <div class="tabs"><button class="vw on" data-v="q">問題</button><button class="vw" data-v="k">くわしい解説</button><button class="vw" data-v="y">やさしい解説</button></div>
+</div>
+<div class="note">問番号を押すと、<b>問題（東進の公開PDF）</b>と<b>くわしい解説</b>の両方がその問のページに動きます。赤いボタンで<b>問題 ⇔ 解説</b>を切りかえられます。くわしい解説がむずかしいときは、緑の<b>やさしい解説</b>（中学生の言葉と絵で説明）を見てください。「本文」は大問の本文（解説ではこの大問で聞かれることの一覧）です。PDFが出ないとき（スマホなど）は「別タブで開く」を使ってください。</div>
+<a class="open" id="open" target="_blank" rel="noopener">別タブで開く</a>
+<iframe id="fq" title="問題"></iframe>
+<iframe id="fk" class="hide" title="くわしい解説"></iframe>
+<iframe id="fy" class="hide" title="やさしい解説"></iframe>
+<script>
+var PQ="https://www.toshin.com/kyotsutest/2024/data/1971/s-keizai.pdf";
+var PK="../kaisetsu/kyotsu-2024-seikei.pdf";
+var PY="../kaisetsu/kyotsu-2024-seikei-yasashii.pdf";
+var M={"1-本": [3, 1, 1], "1-1": [3, 1, 1], "1-2": [4, 2, 1], "1-3": [5, 3, 2], "1-4": [6, 3, 2], "1-5": [7, 4, 2], "1-6": [9, 4, 3], "1-7": [10, 5, 3], "1-8": [11, 5, 3], "2-本": [13, 6, 4], "2-1": [13, 6, 4], "2-2": [14, 7, 4], "2-3": [15, 7, 4], "2-4": [17, 8, 5], "2-5": [19, 8, 5], "2-6": [20, 9, 5], "2-7": [21, 9, 5], "2-8": [22, 10, 6], "3-本": [23, 11, 7], "3-1": [24, 11, 7], "3-2": [25, 12, 7], "3-3": [26, 12, 7], "3-4": [27, 13, 7], "3-5": [28, 13, 8], "3-6": [29, 13, 8], "3-7": [31, 14, 8], "3-8": [32, 15, 9], "4-本": [33, 16, 10], "4-1": [34, 16, 10], "4-2": [35, 17, 10], "4-3": [36, 17, 10], "4-4": [37, 18, 10], "4-5": [39, 19, 11], "4-6": [41, 19, 11]};
+var cur="1-\u672c",v="q",cq=0,ck=0,cy=0;
+function load(){var m=M[cur];
+ if(v=="q"&&cq!=m[0]){document.getElementById('fq').src=PQ+"?p="+m[0]+"#page="+m[0];cq=m[0]}
+ if(v=="k"&&ck!=m[1]){document.getElementById('fk').src=PK+"?p="+m[1]+"#page="+m[1];ck=m[1]}
+ if(v=="y"&&cy!=m[2]){document.getElementById('fy').src=PY+"?p="+m[2]+"#page="+m[2];cy=m[2]}
+ var o=document.getElementById('open');o.href=(v=="q"?PQ+"#page="+m[0]:v=="k"?PK+"#page="+m[1]:PY+"#page="+m[2]);o.textContent=(v=="q"?"問題PDFを別タブで開く（東進）":v=="k"?"くわしい解説を別タブで開く":"やさしい解説を別タブで開く");}
+function show(n){cur=n;
+ document.querySelectorAll('.row button').forEach(function(b){b.classList.toggle('on',b.dataset.n==n)});
+ history.replaceState(null,"","#q"+n);load();}
+document.querySelectorAll('.vw').forEach(function(b){b.onclick=function(){v=b.dataset.v;
+ document.querySelectorAll('.vw').forEach(function(x){x.classList.toggle('on',x==b)});
+ document.getElementById('fq').classList.toggle('hide',v!='q');document.getElementById('fk').classList.toggle('hide',v!='k');document.getElementById('fy').classList.toggle('hide',v!='y');load();}});
+document.querySelector('.bar').addEventListener('click',function(e){if(e.target.dataset.n)show(e.target.dataset.n)});
+var h=decodeURIComponent((location.hash.match(/q(.+)/)||[])[1]||"");show(M[h]?h:cur);
+</script></body></html>

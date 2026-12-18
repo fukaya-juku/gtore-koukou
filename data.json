@@ -349,6 +349,18 @@
        "title": "2024年度 政治・経済（旧課程）",
        "links": [
         {
+         "label": "問題と解説を切りかえて見る",
+         "url": "mondai/kyotsu-2024-seikei.html"
+        },
+        {
+         "label": "くわしい解説",
+         "url": "kaisetsu/kyotsu-2024-seikei.pdf"
+        },
+        {
+         "label": "やさしい解説",
+         "url": "kaisetsu/kyotsu-2024-seikei-yasashii.pdf"
+        },
+        {
          "label": "問題",
          "url": "https://www.toshin.com/kyotsutest/2024/data/1971/s-keizai.pdf"
         },
@@ -360,7 +372,8 @@
          "label": "解説",
          "url": "https://www.toshin.com/kyotsutest/2024/data/2290/s-keizai.pdf"
         }
-       ]
+       ],
+       "note": "「切りかえて見る」は問番号を押すと、問題（東進の公開PDF）と自作のくわしい解説（問題の図に根拠・ポイントを書きこみ）の両方がその問のページに動き、ボタン1つで問題⇔解説を切りかえられます。くわしい解説がむずかしいときは「やさしい解説」（中学生の言葉と絵・図で説明）を見てください。"
       }
      ]
     }
