@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共通テスト 2026 国語 問題と解説</title><style>
+*{box-sizing:border-box} body{margin:0;font-family:"BIZ UDPGothic","Hiragino Maru Gothic ProN","Meiryo",sans-serif;background:#F4F6F9;color:#222}
+header{background:#1F4E79;color:#fff;padding:10px 14px;font-weight:bold;font-size:17px} header a{color:#fff;font-weight:normal;font-size:13px;float:right;margin-top:2px}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid #1F4E79;padding:6px 10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.row{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:2px 0}
+.lab{font-size:12.5px;font-weight:bold;color:#1F4E79;min-width:118px}
+.row button{font:inherit;border:1.5px solid #1F4E79;background:#fff;color:#1F4E79;border-radius:7px;padding:3px 6px;min-width:40px;font-size:12.5px;cursor:pointer}
+.row button.on{background:#1F4E79;color:#fff}
+.tabs{display:flex;gap:6px;margin:6px 0 2px} .tabs button{flex:1;white-space:nowrap;font:inherit;padding:9px 4px;font-weight:bold;font-size:15px;border-radius:10px;border:2px solid #C00000;background:#fff;color:#C00000;cursor:pointer}
+.tabs button.on{background:#C00000;color:#fff} .tabs button[data-v=y]{border-color:#2E8B57;color:#2E8B57} .tabs button[data-v=y].on{background:#2E8B57;color:#fff}
+.note{font-size:12.5px;color:#555;padding:6px 12px;line-height:1.6}
+.open{display:block;margin:4px 12px 6px;text-align:center;background:#fff;color:#1F4E79;border:1.5px solid #1F4E79;text-decoration:none;padding:6px;border-radius:10px;font-size:13px;font-weight:bold}
+iframe{display:block;width:100%;height:calc(100vh - 120px);min-height:480px;border:0;background:#fff} .hide{display:none}
+</style></head><body>
+<header>共通テスト 2026 国語 問題と解説<a href="../#/kyotsu/kokugo">← もどる</a></header>
+<div class="bar">
+ <div class="row"><span class="lab">第1問 評論</span><button data-n="1-本">本文</button> <button data-n="1-1">問1</button> <button data-n="1-2">問2</button> <button data-n="1-3">問3</button> <button data-n="1-4">問4</button> <button data-n="1-5">問5</button> <button data-n="1-6">問6</button> </div>
+ <div class="row"><span class="lab">第2問 小説</span><button data-n="2-本">本文</button> <button data-n="2-1">問1</button> <button data-n="2-2">問2</button> <button data-n="2-3">問3</button> <button data-n="2-4">問4</button> <button data-n="2-5">問5</button> <button data-n="2-6">問6(i)</button> <button data-n="2-7">問6(ii)</button> </div>
+ <div class="row"><span class="lab">第3問 実用文・資料</span><button data-n="3-本">本文</button> <button data-n="3-1">問1</button> <button data-n="3-2">問2</button> <button data-n="3-3">問3(i)</button> <button data-n="3-4">問3(ii)</button> </div>
+ <div class="row"><span class="lab">第4問 古文</span><button data-n="4-本">本文</button> <button data-n="4-1">問1</button> <button data-n="4-2">問2</button> <button data-n="4-3">問3</button> <button data-n="4-4">問4</button> <button data-n="4-5">問5</button> </div>
+ <div class="row"><span class="lab">第5問 漢文</span><button data-n="5-本">本文</button> <button data-n="5-1">問1</button> <button data-n="5-2">問2</button> <button data-n="5-3">問3</button> <button data-n="5-4">問4</button> <button data-n="5-5">問5</button> <button data-n="5-6">問6</button> <button data-n="5-7">問7</button> </div>
+ <div class="tabs"><button class="vw on" data-v="q">問題</button><button class="vw" data-v="k">くわしい解説</button><button class="vw" data-v="y">やさしい解説</button></div>
+</div>
+<div class="note">問番号を押すと、<b>問題（東進の公開PDF）</b>と<b>くわしい解説</b>の両方がその問のページに動きます。赤いボタンで<b>問題 ⇔ 解説</b>を切りかえられます。くわしい解説がむずかしいときは、緑の<b>やさしい解説</b>（中学生の言葉と絵で説明）を見てください。「本文」は大問の本文（くわしい解説では、色の根拠マーカーつき本文一覧。古文・漢文は1文ずつ原文と訳）です。PDFが出ないとき（スマホなど）は「別タブで開く」を使ってください。</div>
+<a class="open" id="open" target="_blank" rel="noopener">別タブで開く</a>
+<iframe id="fq" title="問題"></iframe>
+<iframe id="fk" class="hide" title="くわしい解説"></iframe>
+<iframe id="fy" class="hide" title="やさしい解説"></iframe>
+<script>
+var PQ="https://www.toshin.com/kyotsutest/data/3495/kokugo.pdf";
+var PK="../kaisetsu/kyotsu-2026-kokugo.pdf";
+var PY="../kaisetsu/kyotsu-2026-kokugo-yasashii.pdf";
+var M={"1-本": [4, 1, 1], "1-1": [9, 4, 1], "1-2": [10, 4, 1], "1-3": [11, 5, 1], "1-4": [12, 6, 2], "1-5": [13, 7, 2], "1-6": [14, 8, 3], "2-本": [16, 10, 4], "2-1": [21, 13, 4], "2-2": [22, 14, 4], "2-3": [23, 14, 4], "2-4": [24, 15, 5], "2-5": [25, 16, 5], "2-6": [28, 17, 5], "2-7": [29, 18, 6], "3-本": [30, 19, 7], "3-1": [33, 21, 7], "3-2": [33, 21, 7], "3-3": [35, 22, 7], "3-4": [36, 23, 8], "4-本": [38, 25, 9], "4-1": [41, 27, 9], "4-2": [42, 28, 9], "4-3": [43, 28, 9], "4-4": [44, 29, 10], "4-5": [45, 30, 10], "5-本": [46, 32, 11], "5-1": [48, 33, 11], "5-2": [48, 34, 11], "5-3": [49, 34, 11], "5-4": [49, 35, 11], "5-5": [50, 36, 12], "5-6": [50, 36, 12], "5-7": [51, 37, 12]};
+var cur="1-\u672c",v="q",cq=0,ck=0,cy=0;
+function load(){var m=M[cur];
+ if(v=="q"&&cq!=m[0]){document.getElementById('fq').src=PQ+"?p="+m[0]+"#page="+m[0];cq=m[0]}
+ if(v=="k"&&ck!=m[1]){document.getElementById('fk').src=PK+"?p="+m[1]+"#page="+m[1];ck=m[1]}
+ if(v=="y"&&cy!=m[2]){document.getElementById('fy').src=PY+"?p="+m[2]+"#page="+m[2];cy=m[2]}
+ var o=document.getElementById('open');o.href=(v=="q"?PQ+"#page="+m[0]:v=="k"?PK+"#page="+m[1]:PY+"#page="+m[2]);o.textContent=(v=="q"?"問題PDFを別タブで開く（東進）":v=="k"?"くわしい解説を別タブで開く":"やさしい解説を別タブで開く");}
+function show(n){cur=n;
+ document.querySelectorAll('.row button').forEach(function(b){b.classList.toggle('on',b.dataset.n==n)});
+ history.replaceState(null,"","#q"+n);load();}
+document.querySelectorAll('.vw').forEach(function(b){b.onclick=function(){v=b.dataset.v;
+ document.querySelectorAll('.vw').forEach(function(x){x.classList.toggle('on',x==b)});
+ document.getElementById('fq').classList.toggle('hide',v!='q');document.getElementById('fk').classList.toggle('hide',v!='k');document.getElementById('fy').classList.toggle('hide',v!='y');load();}});
+document.querySelector('.bar').addEventListener('click',function(e){if(e.target.dataset.n)show(e.target.dataset.n)});
+var h=decodeURIComponent((location.hash.match(/q(.+)/)||[])[1]||"");show(M[h]?h:cur);
+</script></body></html>
