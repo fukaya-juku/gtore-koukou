@@ -199,6 +199,10 @@
        "title": "2025年度 リスニング",
        "links": [
         {
+         "label": "音声つき解説（台本・和訳・根拠）",
+         "url": "listen/kyotsu-2025.html"
+        },
+        {
          "label": "問題",
          "url": "https://www.toshin.com/kyotsutest/2025/data/2846/listening.pdf"
         },
@@ -214,7 +218,8 @@
          "label": "スクリプト",
          "url": "https://www.toshin.com/kyotsutest/2025/data/3135/listening_script.pdf"
         }
-       ]
+       ],
+       "note": "「音声つき解説」は大学入試センターの公式音声を問ごとに再生し、答え合わせ・台本・和訳・根拠マーカーつき（行をタップするとそこから再生）。"
       },
       {
        "title": "2024年度（旧課程） リーディング",
