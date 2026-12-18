@@ -50,6 +50,18 @@
        "title": "2025年度（新課程・大問5つ）",
        "links": [
         {
+         "label": "問題と解説を切りかえて見る",
+         "url": "mondai/kyotsu-2025-kokugo.html"
+        },
+        {
+         "label": "くわしい解説",
+         "url": "kaisetsu/kyotsu-2025-kokugo.pdf"
+        },
+        {
+         "label": "やさしい解説",
+         "url": "kaisetsu/kyotsu-2025-kokugo-yasashii.pdf"
+        },
+        {
          "label": "問題",
          "url": "https://www.toshin.com/kyotsutest/2025/data/2756/kokugo.pdf"
         },
@@ -65,7 +77,8 @@
          "label": "正解",
          "url": "https://www.toshin.com/kyotsutest/2025/answer_kokugo.html"
         }
-       ]
+       ],
+       "note": "「切りかえて見る」は問番号を押すと、問題（東進の公開PDF）と自作の解説がその問のページに動き、ボタン1つで問題⇔くわしい解説⇔やさしい解説を切りかえられます。くわしい解説は本文一覧（根拠に問ごとの色）＋1問1カード（選択肢すべてに○×と理由）、古文・漢文は1文ずつ原文と現代語訳・単語つき。"
       },
       {
        "title": "2024年度（旧課程・大問4つ）",
