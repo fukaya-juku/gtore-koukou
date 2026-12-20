@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>英検4級 2026年度 第1回 リスニング（台本・音声つき解説）</title>
+<style>
+:root { --blue:#1F4E79; --red:#C00000; --green:#2E7D32; --orange:#C07000; --ink:#1d1d1d; --bg:#fff; --soft:#f3f7fb; --now:#e3effb; --ev:#fff176; --card:#fff; --line:#cfd8e3; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --ink:#eee; --bg:#15191e; --soft:#1e2a36; --now:#1f3550; --ev:#8a7a12; --card:#1b2129; --line:#3a4654; --blue:#8fb8e0; --green:#7cc47f; --red:#ff8a80; }
+}
+:root[data-theme="dark"] { --ink:#eee; --bg:#15191e; --soft:#1e2a36; --now:#1f3550; --ev:#8a7a12; --card:#1b2129; --line:#3a4654; --blue:#8fb8e0; --green:#7cc47f; --red:#ff8a80; }
+* { box-sizing:border-box; }
+html, body { margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",system-ui,sans-serif; line-height:1.6; -webkit-text-size-adjust:100%; }
+.wrap { max-width:720px; margin:0 auto; padding:12px 16px 48px; }
+h1 { font-size:20px; color:var(--blue); margin:8px 0 2px; }
+.sub { font-size:13px; opacity:.8; margin:0 0 10px; }
+.chip { display:inline-block; font-size:12px; color:#fff; background:#1F4E79; border-radius:4px; padding:1px 8px; margin-right:6px; }
+.howto { background:var(--soft); border-radius:8px; padding:8px 12px; font-size:14px; }
+.howto p { margin:2px 0; }
+.howto b { display:inline-block; width:20px; height:20px; line-height:20px; text-align:center; border-radius:50%; background:#1F4E79; color:#fff; font-size:12px; margin-right:4px; }
+.settings { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:8px; align-items:center; background:var(--bg); border-bottom:1.5px solid var(--line); padding:8px 0; margin:8px 0 4px; }
+.opt { font-size:14px; display:flex; align-items:center; gap:6px; }
+.opt input { width:20px; height:20px; accent-color:#1F4E79; }
+button { font:inherit; cursor:pointer; color:inherit; }
+.btn { border:1.5px solid var(--blue); background:var(--card); color:var(--blue); border-radius:8px; padding:6px 12px; min-height:44px; min-width:44px; font-weight:700; }
+.btn.main { background:#1F4E79; border-color:#1F4E79; color:#fff; min-width:92px; }
+.btn[aria-pressed="true"] { background:#1F4E79; border-color:#1F4E79; color:#fff; }
+.btn:disabled { opacity:.4; cursor:default; }
+.sec { margin-top:22px; }
+h2 { font-size:17px; color:var(--blue); border-left:5px solid var(--blue); padding-left:8px; margin:0 0 4px; }
+.inst-en { margin:0; font-size:14px; }
+.inst { margin:0; font-size:14px; }
+.prob { border:1.5px solid var(--line); border-radius:12px; padding:10px 12px 12px; margin:14px 0; background:var(--card); }
+h3 { margin:0 0 6px; font-size:18px; color:var(--blue); }
+.player { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.seek { flex:1 1 120px; min-width:100px; accent-color:#1F4E79; }
+.time { font-size:13px; font-variant-numeric:tabular-nums; min-width:80px; text-align:right; }
+.play-now { font-size:12px; color:var(--orange); font-weight:700; }
+
+/* 選択肢 */
+.chs { margin:10px 0 6px; display:grid; gap:8px; }
+.chs.pic { grid-template-columns:repeat(2, 1fr); }
+@media (min-width:600px) { .chs.pic { grid-template-columns:repeat(4, 1fr); } }
+.ch { position:relative; border:2px solid var(--line); border-radius:10px; background:#fff; color:#1d1d1d; padding:22px 6px 6px; text-align:center; min-height:44px; }
+.ch.pic svg { width:100%; max-width:130px; height:auto; display:block; margin:0 auto; }
+.ch .k { position:absolute; left:6px; top:4px; font-weight:800; font-size:15px; border:1.5px solid #333; border-radius:4px; padding:0 6px; line-height:1.3; background:#fff; color:#1d1d1d; }
+.ch .cap { display:block; font-size:13px; line-height:1.3; margin-top:2px; }
+.chs.txt { grid-template-columns:1fr; }
+.ch.txt { text-align:left; padding:10px 10px 10px 44px; font-size:16px; }
+.ch.txt .k { top:50%; transform:translateY(-50%); left:10px; }
+.ch[aria-pressed="true"] { border-color:#1F4E79; box-shadow:0 0 0 3px #9cc3ea; }
+.ch.ok { border-color:#2E7D32; box-shadow:0 0 0 3px #a5d6a7; }
+.ch.ng { border-color:#C00000; box-shadow:0 0 0 3px #f5b5b5; }
+.checkrow { display:flex; align-items:center; gap:10px; margin-top:6px; }
+.result { font-weight:800; font-size:16px; }
+.result.ok { color:var(--green); }
+.result.ng { color:var(--red); }
+
+/* 台本・解説 */
+details.sc { margin-top:10px; border-top:1.5px dashed var(--line); padding-top:6px; }
+details.sc summary { color:var(--green); font-weight:700; cursor:pointer; min-height:40px; line-height:40px; }
+.expl { border:1.5px solid var(--orange); border-radius:8px; padding:6px 10px; margin:6px 0; }
+.expl .h { font-weight:700; color:var(--orange); }
+.expl .h b { color:var(--red); font-size:18px; }
+.expl ul { margin:4px 0; padding-left:20px; font-size:14px; }
+.expl b { color:var(--red); }
+.tip { font-size:14px; margin:4px 0 2px; }
+.chmean { border:1px solid var(--line); border-radius:8px; padding:6px 10px; margin:6px 0; font-size:14px; }
+.chmean .h { font-weight:700; color:var(--blue); }
+.chmean p { margin:4px 0; }
+.note { font-size:13px; color:var(--green); margin:6px 0; }
+.turn { border-left:4px solid transparent; border-radius:8px; padding:6px 8px; margin:4px 0; cursor:pointer; }
+.turn.now { background:var(--now); border-left-color:var(--blue); }
+.who { display:inline-block; font-size:12px; font-weight:700; color:#fff; border-radius:4px; padding:0 7px; background:#1F4E79; }
+.who.f { background:#8a4b9c; }
+.who.c { background:#2E7D32; }
+.who.narr { background:#555; }
+.who.q { background:#C07000; }
+.s { margin:2px 0 6px; }
+.en { font-size:17px; line-height:2.3; overflow-wrap:break-word; }
+.en ruby { ruby-position:over; white-space:nowrap; }
+.en rt { font-size:10px; color:var(--blue); letter-spacing:0; }
+mark.ev { background:var(--ev); color:inherit; border-radius:3px; padding:0 1px; }
+.jp { font-size:14px; line-height:1.5; }
+.voc { font-size:13px; line-height:1.5; color:var(--green); margin-top:2px; }
+.vl { display:inline-block; font-size:11px; font-weight:700; color:#fff; background:#2E7D32; border-radius:3px; padding:0 5px; margin-right:6px; }
+.score { text-align:center; margin-top:20px; }
+#score { font-size:17px; font-weight:800; color:var(--blue); }
+
+.pics { display:block; width:100%; max-width:640px; margin:8px auto; background:#fff; border-radius:8px; }
+.qq { border-top:1px dashed var(--line); padding-top:8px; margin-top:8px; }
+.ql { margin:0 0 4px; font-weight:700; }
+.chs { display:flex; flex-direction:column; gap:6px; }
+.chs.pic { flex-direction:row; }
+.chs.pic .ch { flex:1; text-align:center; font-weight:700; font-size:18px; }
+.ch { text-align:left; border:1.5px solid var(--line); background:var(--card); border-radius:8px; padding:8px 10px; min-height:44px; font:inherit; color:inherit; cursor:pointer; }
+.ch[aria-pressed="true"] { border-color:var(--blue); background:var(--now); }
+.ch.ok { border-color:var(--green); background:#e3f4e4; color:#1b5e20; }
+.ch.ng { border-color:var(--red); background:#fdecec; color:#8e0000; }
+.frame { font-size:15px; }
+.inp { font:inherit; font-size:16px; width:9em; border:none; border-bottom:2px solid var(--blue); background:transparent; color:inherit; margin:0 4px; padding:2px 4px; }
+.inp.ok { border-color:var(--green); } .inp.ng { border-color:var(--red); }
+.checkrow { display:flex; gap:10px; align-items:center; margin-top:8px; }
+.result.ok { color:var(--green); font-weight:700; } .result.ng { color:var(--red); font-weight:700; }
+.expl { background:var(--soft); border-radius:8px; padding:8px 12px; margin-top:8px; font-size:14px; }
+.expl .h { font-weight:700; color:var(--red); }
+.expl ul { margin:4px 0 4px 18px; padding:0; }
+.tip .vl, .voc .vl, .hint .hl { display:inline-block; font-size:11px; font-weight:700; color:#fff; border-radius:4px; padding:0 6px; margin-right:6px; }
+.tip .vl { background:#C07000; } .voc .vl { background:#2E7D32; } .hint .hl { background:#C00000; }
+.key { color:var(--red); font-weight:800; text-decoration:underline; text-decoration-thickness:2px; }
+.key ruby rt { color:var(--red); }
+.hint { font-size:13.5px; color:var(--red); margin-top:2px; }
+.who.blank { background:transparent; }
+.score { font-weight:700; margin:16px 0 4px; }
+
+.who.m { background:#1F4E79; } .who.f { background:#8a4b9c; } .who.q { background:#C07000; } .who.narr { background:#555; }
+.pre { border:1.5px dashed #1E6FD9; background:var(--soft); border-radius:8px; padding:6px 10px; margin:8px 0; font-size:14px; }
+.pre .vl { background:#1E6FD9; }
+.ch .n { display:inline-block; min-width:1.6em; font-weight:800; }
+.ch .cj { display:block; font-size:12.5px; opacity:.75; margin-left:1.6em; }
+table.ox { border-collapse:collapse; width:100%; font-size:13.5px; margin:6px 0; }
+table.ox td { border:1px solid var(--line); padding:4px 6px; vertical-align:top; }
+table.ox td.m { width:2em; text-align:center; font-weight:800; }
+table.ox tr.o td { background:#fff3f3; color:#1d1d1d; } table.ox tr.o td.m { color:#C00000; }
+.why { display:inline-block; font-size:11px; font-weight:700; border-radius:4px; padding:0 6px; margin-right:4px; background:#e5e5e5; color:#555; }
+.why.ok { background:#d2f0d2; color:#1f7a2e; }
+.howto .ev { padding:0 2px; }
+.part { margin-top:26px; }
+.opt select { font:inherit; }
+.copyright { margin:24px 12px 16px; font-size:11px; color:#777; text-align:center; line-height:1.6; }
+.chs.p1{grid-template-columns:repeat(3,1fr)}.chs.p1 .ch{text-align:center;font-size:18px;font-weight:800;padding:10px 4px}.chs.p1 .ch .cj{display:block;font-size:13px;font-weight:400;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="chip">英検対策</span><span class="chip">公式音声</span>
+  <h1>英検4級 2026年度 第1回 リスニング（台本・音声つき解説）</h1>
+  <p class="sub">第1部 No.1〜10（会話の応答）／第2部 No.11〜20（会話）／第3部 No.21〜30（英文）　<a href="#part2">第2部へ</a>　<a href="#part3">第3部へ</a></p>
+  <div class="howto">
+    <p><b>1</b> 「放送の前に」を読んで、何を聞きとるか決める。（第1部は本番と同じく選択肢が書いてありません）</p>
+    <p><b>2</b> 「▶ 聞く」で放送を聞き（本番と同じく第1部〜第3部すべて2回）、答えを選んで「答え合わせ」。</p>
+    <p><b>3</b> 「台本・和訳を見ながら聞く」で、英文を目で追いながらもう一度聞く。<mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉。行をタップするとそこから流れます。</p>
+  </div>
+  <div class="settings">
+    <span class="opt">速さ</span>
+    <button type="button" class="btn rate" data-rate="0.8" aria-pressed="false">ゆっくり</button>
+    <button type="button" class="btn rate" data-rate="1" aria-pressed="true">ふつう</button>
+    <label class="opt"><input type="checkbox" id="openall">台本を全部ひらく</label>
+  </div>
+<section class="part" id="part1"><h2>第1部</h2><p class="inst">イラストを参考にしながら対話と応答を聞き、最も適切な応答を1〜3の中から1つ選びなさい。（放送は2回）</p></section><section class="prob" id="p0">
+<h3>No.1</h3>
+<div class="player" data-p="0">
+  <button type="button" class="btn main play" data-p="0">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="0" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="0" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="0">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>What time（何時）→ 時刻を答える。</div>
+<div class="qq">
+<div class="chs p1" data-q="0"><button type="button" class="ch" data-q="0" data-k="1"><span class="n">1</span><span class="cj" hidden>At 1:30.<br>1時半だよ。</span></button><button type="button" class="ch" data-q="0" data-k="2"><span class="n">2</span><span class="cj" hidden>On Saturday.<br>土曜日だよ。</span></button><button type="button" class="ch" data-q="0" data-k="3"><span class="n">3</span><span class="cj" hidden>Let&#x27;s go now.<br>今行こう。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="0" disabled>答え合わせ</button><span class="result" data-q="0" aria-live="polite"></span></div>
+<div class="expl" data-q="0" hidden><div class="h">正解 <b>1</b>　1時半だよ。</div><ul><li>What time does it start?</li><li><b>At 1:30.</b></li></ul>
+<table class="ox"><tr class="o"><td class="m">1</td><td>1時半だよ。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">2</td><td>土曜日だよ。</td><td class="m">×</td><td>曜日ではなく時刻</td></tr><tr><td class="m">3</td><td>今行こう。</td><td class="m">×</td><td>今ではない</td></tr></table><p class="tip"><span class="vl">ポイント</span>What time → At ～.</p></div>
+</div>
+<details class="sc" data-p="0"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="0" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 1</div></div></div><div class="turn" data-p="0" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Hi, Brian.</div><div class="jp">こんにちは、ブライアン。</div></div></div><div class="turn" data-p="0" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">Hi, Sally. Do you want to watch a soccer game this Saturday?</div><div class="jp">やあ、サリー。今週の土曜日にサッカーの試合を見ない？</div></div></div><div class="turn" data-p="0" data-t="2"><span class="who f">女性</span><div class="s"><div class="en">Sure. <mark class="ev"><strong class="key">What time</strong> does it start?</mark></div><div class="jp">いいわよ。何時に始まるの？</div></div></div><div class="turn" data-p="0" data-t="3"><span class="who f">女性</span><div class="s"><div class="en">1&nbsp; At 1:30. <span class="why ok">← 正解</span></div><div class="jp">1時半だよ。</div></div></div><div class="turn" data-p="0" data-t="4"><span class="who f">女性</span><div class="s"><div class="en">2&nbsp; On Saturday.</div><div class="jp">土曜日だよ。</div></div></div><div class="turn" data-p="0" data-t="5"><span class="who f">女性</span><div class="s"><div class="en">3&nbsp; Let&#x27;s go now.</div><div class="jp">今行こう。</div></div></div>
+</div></details></section><section class="prob" id="p1">
+<h3>No.2</h3>
+<div class="player" data-p="1">
+  <button type="button" class="btn main play" data-p="1">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="1" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="1" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="1">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>How about ～?（～はどう？）への返事。</div>
+<div class="qq">
+<div class="chs p1" data-q="1"><button type="button" class="ch" data-q="1" data-k="1"><span class="n">1</span><span class="cj" hidden>It&#x27;s near here.<br>この近くよ。</span></button><button type="button" class="ch" data-q="1" data-k="2"><span class="n">2</span><span class="cj" hidden>With Mr. Wilson.<br>ウィルソンさんとよ。</span></button><button type="button" class="ch" data-q="1" data-k="3"><span class="n">3</span><span class="cj" hidden>That&#x27;s fine.<br>それでいいわ。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="1" disabled>答え合わせ</button><span class="result" data-q="1" aria-live="polite"></span></div>
+<div class="expl" data-q="1" hidden><div class="h">正解 <b>3</b>　それでいいわ。</div><ul><li>How about 12:30, then?</li><li><b>That's fine.</b>（それでいい）</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>この近くよ。</td><td class="m">×</td><td>場所ではない</td></tr><tr><td class="m">2</td><td>ウィルソンさんとよ。</td><td class="m">×</td><td>だれとではない</td></tr><tr class="o"><td class="m">3</td><td>それでいいわ。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>How about ～? → OK / That's fine.</p></div>
+</div>
+<details class="sc" data-p="1"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="1" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 2</div></div></div><div class="turn" data-p="1" data-t="0"><span class="who m">男性</span><div class="s"><div class="en">Let&#x27;s have lunch today.</div><div class="jp">今日いっしょに昼ご飯を食べよう。</div></div></div><div class="turn" data-p="1" data-t="1"><span class="who f">女性</span><div class="s"><div class="en">Sure, but I have a meeting until noon.</div><div class="jp">いいわよ、でもお昼まで会議があるの。</div></div></div><div class="turn" data-p="1" data-t="2"><span class="who m">男性</span><div class="s"><div class="en"><mark class="ev"><strong class="key">How about 12:30</strong>, then?</mark></div><div class="jp">じゃあ12時半はどう？</div></div></div><div class="turn" data-p="1" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">1&nbsp; It&#x27;s near here.</div><div class="jp">この近くよ。</div></div></div><div class="turn" data-p="1" data-t="4"><span class="who m">男性</span><div class="s"><div class="en">2&nbsp; With Mr. Wilson.</div><div class="jp">ウィルソンさんとよ。</div></div></div><div class="turn" data-p="1" data-t="5"><span class="who m">男性</span><div class="s"><div class="en">3&nbsp; That&#x27;s fine. <span class="why ok">← 正解</span></div><div class="jp">それでいいわ。</div></div></div>
+</div></details></section><section class="prob" id="p2">
+<h3>No.3</h3>
+<div class="player" data-p="2">
+  <button type="button" class="btn main play" data-p="2">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="2" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="2" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="2">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>Anything else?（ほかには？）</div>
+<div class="qq">
+<div class="chs p1" data-q="2"><button type="button" class="ch" data-q="2" data-k="1"><span class="n">1</span><span class="cj" hidden>At twelve o&#x27;clock.<br>12時に。</span></button><button type="button" class="ch" data-q="2" data-k="2"><span class="n">2</span><span class="cj" hidden>No, that&#x27;s all.<br>ううん、それで全部。</span></button><button type="button" class="ch" data-q="2" data-k="3"><span class="n">3</span><span class="cj" hidden>Yes, he did.<br>うん、彼はしたよ。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="2" disabled>答え合わせ</button><span class="result" data-q="2" aria-live="polite"></span></div>
+<div class="expl" data-q="2" hidden><div class="h">正解 <b>2</b>　ううん、それで全部。</div><ul><li>Anything else?</li><li><b>No, that's all.</b></li></ul>
+<table class="ox"><tr><td class="m">1</td><td>12時に。</td><td class="m">×</td><td>時刻は聞かれていない</td></tr><tr class="o"><td class="m">2</td><td>ううん、それで全部。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">3</td><td>うん、彼はしたよ。</td><td class="m">×</td><td>he がだれかわからない</td></tr></table><p class="tip"><span class="vl">ポイント</span>Anything else? → That's all.</p></div>
+</div>
+<details class="sc" data-p="2"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="2" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 3</div></div></div><div class="turn" data-p="2" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Do we have any meetings today?</div><div class="jp">今日は会議がある？</div></div></div><div class="turn" data-p="2" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">Yes, we have one with Alan and Janet this afternoon.</div><div class="jp">うん、午後にアランとジャネットとあるよ。</div></div></div><div class="turn" data-p="2" data-t="2"><span class="who f">女性</span><div class="s"><div class="en">OK. <mark class="ev"><strong class="key">Anything else</strong>?</mark></div><div class="jp">わかった。ほかには？</div></div></div><div class="turn" data-p="2" data-t="3"><span class="who f">女性</span><div class="s"><div class="en">1&nbsp; At twelve o&#x27;clock.</div><div class="jp">12時に。</div></div></div><div class="turn" data-p="2" data-t="4"><span class="who f">女性</span><div class="s"><div class="en">2&nbsp; No, that&#x27;s all. <span class="why ok">← 正解</span></div><div class="jp">ううん、それで全部。</div></div></div><div class="turn" data-p="2" data-t="5"><span class="who f">女性</span><div class="s"><div class="en">3&nbsp; Yes, he did.</div><div class="jp">うん、彼はしたよ。</div></div></div>
+</div></details></section><section class="prob" id="p3">
+<h3>No.4</h3>
+<div class="player" data-p="3">
+  <button type="button" class="btn main play" data-p="3">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="3" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="3" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="3">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>Where（どこ）→ 場所。</div>
+<div class="qq">
+<div class="chs p1" data-q="3"><button type="button" class="ch" data-q="3" data-k="1"><span class="n">1</span><span class="cj" hidden>On the third floor.<br>3階です。</span></button><button type="button" class="ch" data-q="3" data-k="2"><span class="n">2</span><span class="cj" hidden>At six o&#x27;clock.<br>6時です。</span></button><button type="button" class="ch" data-q="3" data-k="3"><span class="n">3</span><span class="cj" hidden>I&#x27;ll buy them.<br>わたしがそれを買います。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="3" disabled>答え合わせ</button><span class="result" data-q="3" aria-live="polite"></span></div>
+<div class="expl" data-q="3" hidden><div class="h">正解 <b>1</b>　3階です。</div><ul><li>Where are the women's shoes?</li><li><b>On the third floor.</b></li></ul>
+<table class="ox"><tr class="o"><td class="m">1</td><td>3階です。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">2</td><td>6時です。</td><td class="m">×</td><td>時刻ではない</td></tr><tr><td class="m">3</td><td>わたしがそれを買います。</td><td class="m">×</td><td>店員は買わない</td></tr></table><p class="tip"><span class="vl">ポイント</span>floor＝階。</p></div>
+</div>
+<details class="sc" data-p="3"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="3" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 4</div></div></div><div class="turn" data-p="3" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Excuse me.</div><div class="jp">すみません。</div></div></div><div class="turn" data-p="3" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">How can I help you?</div><div class="jp">いらっしゃいませ。</div></div></div><div class="turn" data-p="3" data-t="2"><span class="who f">女性</span><div class="s"><div class="en"><mark class="ev"><strong class="key">Where</strong> are the women&#x27;s shoes?</mark></div><div class="jp">女性用のくつはどこですか。</div></div></div><div class="turn" data-p="3" data-t="3"><span class="who f">女性</span><div class="s"><div class="en">1&nbsp; On the third floor. <span class="why ok">← 正解</span></div><div class="jp">3階です。</div></div></div><div class="turn" data-p="3" data-t="4"><span class="who f">女性</span><div class="s"><div class="en">2&nbsp; At six o&#x27;clock.</div><div class="jp">6時です。</div></div></div><div class="turn" data-p="3" data-t="5"><span class="who f">女性</span><div class="s"><div class="en">3&nbsp; I&#x27;ll buy them.</div><div class="jp">わたしがそれを買います。</div></div></div>
+</div></details></section><section class="prob" id="p4">
+<h3>No.5</h3>
+<div class="player" data-p="4">
+  <button type="button" class="btn main play" data-p="4">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="4" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="4" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="4">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>Will you ～?（～する？）への返事。</div>
+<div class="qq">
+<div class="chs p1" data-q="4"><button type="button" class="ch" data-q="4" data-k="1"><span class="n">1</span><span class="cj" hidden>I think so.<br>そう思うよ。</span></button><button type="button" class="ch" data-q="4" data-k="2"><span class="n">2</span><span class="cj" hidden>Twice a day.<br>1日2回。</span></button><button type="button" class="ch" data-q="4" data-k="3"><span class="n">3</span><span class="cj" hidden>It&#x27;s my ball.<br>ぼくのボールだよ。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="4" disabled>答え合わせ</button><span class="result" data-q="4" aria-live="polite"></span></div>
+<div class="expl" data-q="4" hidden><div class="h">正解 <b>1</b>　そう思うよ。</div><ul><li>Will you come home by noon?</li><li><b>I think so.</b>（そう思う）</li></ul>
+<table class="ox"><tr class="o"><td class="m">1</td><td>そう思うよ。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">2</td><td>1日2回。</td><td class="m">×</td><td>回数ではない</td></tr><tr><td class="m">3</td><td>ぼくのボールだよ。</td><td class="m">×</td><td>ボールの話ではない</td></tr></table><p class="tip"><span class="vl">ポイント</span>I think so.＝そう思う。</p></div>
+</div>
+<details class="sc" data-p="4"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="4" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 5</div></div></div><div class="turn" data-p="4" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">What time does your volleyball practice start on Saturday?</div><div class="jp">土曜日のバレーボールの練習は何時に始まるの？</div></div></div><div class="turn" data-p="4" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">At 9 a.m.</div><div class="jp">午前9時だよ。</div></div></div><div class="turn" data-p="4" data-t="2"><span class="who f">女性</span><div class="s"><div class="en"><mark class="ev">Will you come home <strong class="key">by noon</strong>?</mark></div><div class="jp">お昼までに帰ってくる？</div></div></div><div class="turn" data-p="4" data-t="3"><span class="who f">女性</span><div class="s"><div class="en">1&nbsp; I think so. <span class="why ok">← 正解</span></div><div class="jp">そう思うよ。</div></div></div><div class="turn" data-p="4" data-t="4"><span class="who f">女性</span><div class="s"><div class="en">2&nbsp; Twice a day.</div><div class="jp">1日2回。</div></div></div><div class="turn" data-p="4" data-t="5"><span class="who f">女性</span><div class="s"><div class="en">3&nbsp; It&#x27;s my ball.</div><div class="jp">ぼくのボールだよ。</div></div></div>
+</div></details></section><section class="prob" id="p5">
+<h3>No.6</h3>
+<div class="player" data-p="5">
+  <button type="button" class="btn main play" data-p="5">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="5" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="5" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="5">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>Do you want ～?（いる？）への返事。</div>
+<div class="qq">
+<div class="chs p1" data-q="5"><button type="button" class="ch" data-q="5" data-k="1"><span class="n">1</span><span class="cj" hidden>That sounds nice.<br>いいわね。</span></button><button type="button" class="ch" data-q="5" data-k="2"><span class="n">2</span><span class="cj" hidden>Chicken, please.<br>チキンをお願い。</span></button><button type="button" class="ch" data-q="5" data-k="3"><span class="n">3</span><span class="cj" hidden>In cooking class.<br>料理教室で。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="5" disabled>答え合わせ</button><span class="result" data-q="5" aria-live="polite"></span></div>
+<div class="expl" data-q="5" hidden><div class="h">正解 <b>1</b>　いいわね。</div><ul><li>Do you want some coffee?</li><li><b>That sounds nice.</b></li></ul>
+<table class="ox"><tr class="o"><td class="m">1</td><td>いいわね。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">2</td><td>チキンをお願い。</td><td class="m">×</td><td>おなかはすいていない</td></tr><tr><td class="m">3</td><td>料理教室で。</td><td class="m">×</td><td>場所ではない</td></tr></table><p class="tip"><span class="vl">ポイント</span>すすめられたら That sounds nice.</p></div>
+</div>
+<details class="sc" data-p="5"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="5" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 6</div></div></div><div class="turn" data-p="5" data-t="0"><span class="who m">男性</span><div class="s"><div class="en">Are you hungry?</div><div class="jp">おなかすいてる？</div></div></div><div class="turn" data-p="5" data-t="1"><span class="who f">女性</span><div class="s"><div class="en">Not really.</div><div class="jp">そんなに。</div></div></div><div class="turn" data-p="5" data-t="2"><span class="who m">男性</span><div class="s"><div class="en"><mark class="ev">Do you want some <strong class="key">coffee</strong>?</mark></div><div class="jp">コーヒーはいる？</div></div></div><div class="turn" data-p="5" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">1&nbsp; That sounds nice. <span class="why ok">← 正解</span></div><div class="jp">いいわね。</div></div></div><div class="turn" data-p="5" data-t="4"><span class="who m">男性</span><div class="s"><div class="en">2&nbsp; Chicken, please.</div><div class="jp">チキンをお願い。</div></div></div><div class="turn" data-p="5" data-t="5"><span class="who m">男性</span><div class="s"><div class="en">3&nbsp; In cooking class.</div><div class="jp">料理教室で。</div></div></div>
+</div></details></section><section class="prob" id="p6">
+<h3>No.7</h3>
+<div class="player" data-p="6">
+  <button type="button" class="btn main play" data-p="6">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="6" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="6" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="6">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>命令（～しなさい）への返事。</div>
+<div class="qq">
+<div class="chs p1" data-q="6"><button type="button" class="ch" data-q="6" data-k="1"><span class="n">1</span><span class="cj" hidden>No, you won&#x27;t.<br>ううん、きみはしないよ。</span></button><button type="button" class="ch" data-q="6" data-k="2"><span class="n">2</span><span class="cj" hidden>Since this morning.<br>今朝からだよ。</span></button><button type="button" class="ch" data-q="6" data-k="3"><span class="n">3</span><span class="cj" hidden>All right, Mom.<br>わかったよ、ママ。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="6" disabled>答え合わせ</button><span class="result" data-q="6" aria-live="polite"></span></div>
+<div class="expl" data-q="6" hidden><div class="h">正解 <b>3</b>　わかったよ、ママ。</div><ul><li>Take your umbrella with you.</li><li><b>All right, Mom.</b></li></ul>
+<table class="ox"><tr><td class="m">1</td><td>ううん、きみはしないよ。</td><td class="m">×</td><td>意味が通らない</td></tr><tr><td class="m">2</td><td>今朝からだよ。</td><td class="m">×</td><td>雨はふっていない</td></tr><tr class="o"><td class="m">3</td><td>わかったよ、ママ。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>命令 → All right. / OK.</p></div>
+</div>
+<details class="sc" data-p="6"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="6" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 7</div></div></div><div class="turn" data-p="6" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Is it raining outside?</div><div class="jp">外は雨がふってる？</div></div></div><div class="turn" data-p="6" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">No, but the sky is dark.</div><div class="jp">ううん、でも空が暗いよ。</div></div></div><div class="turn" data-p="6" data-t="2"><span class="who f">女性</span><div class="s"><div class="en"><mark class="ev">Take your <strong class="key">umbrella</strong> with you.</mark></div><div class="jp">かさを持っていきなさい。</div></div></div><div class="turn" data-p="6" data-t="3"><span class="who f">女性</span><div class="s"><div class="en">1&nbsp; No, you won&#x27;t.</div><div class="jp">ううん、きみはしないよ。</div></div></div><div class="turn" data-p="6" data-t="4"><span class="who f">女性</span><div class="s"><div class="en">2&nbsp; Since this morning.</div><div class="jp">今朝からだよ。</div></div></div><div class="turn" data-p="6" data-t="5"><span class="who f">女性</span><div class="s"><div class="en">3&nbsp; All right, Mom. <span class="why ok">← 正解</span></div><div class="jp">わかったよ、ママ。</div></div></div>
+</div></details></section><section class="prob" id="p7">
+<h3>No.8</h3>
+<div class="player" data-p="7">
+  <button type="button" class="btn main play" data-p="7">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="7" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="7" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="7">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>Do you have ～?（いる？）</div>
+<div class="qq">
+<div class="chs p1" data-q="7"><button type="button" class="ch" data-q="7" data-k="1"><span class="n">1</span><span class="cj" hidden>I don&#x27;t have any.<br>1人もいないわ。</span></button><button type="button" class="ch" data-q="7" data-k="2"><span class="n">2</span><span class="cj" hidden>No. I can&#x27;t swim.<br>ううん。泳げないの。</span></button><button type="button" class="ch" data-q="7" data-k="3"><span class="n">3</span><span class="cj" hidden>Next week.<br>来週よ。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="7" disabled>答え合わせ</button><span class="result" data-q="7" aria-live="polite"></span></div>
+<div class="expl" data-q="7" hidden><div class="h">正解 <b>1</b>　1人もいないわ。</div><ul><li>Do you have any brothers or sisters?</li><li><b>I don't have any.</b>（1人もいない）</li></ul>
+<table class="ox"><tr class="o"><td class="m">1</td><td>1人もいないわ。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">2</td><td>ううん。泳げないの。</td><td class="m">×</td><td>泳ぎの話ではない</td></tr><tr><td class="m">3</td><td>来週よ。</td><td class="m">×</td><td>いつかではない</td></tr></table><p class="tip"><span class="vl">ポイント</span>not ～ any＝ひとつもない。</p></div>
+</div>
+<details class="sc" data-p="7"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="7" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 8</div></div></div><div class="turn" data-p="7" data-t="0"><span class="who m">男性</span><div class="s"><div class="en">I&#x27;m going to the beach with my brother.</div><div class="jp">弟（兄）と海に行くんだ。</div></div></div><div class="turn" data-p="7" data-t="1"><span class="who f">女性</span><div class="s"><div class="en">That sounds good!</div><div class="jp">いいわね！</div></div></div><div class="turn" data-p="7" data-t="2"><span class="who m">男性</span><div class="s"><div class="en"><mark class="ev">Do you have any <strong class="key">brothers or sisters</strong>?</mark></div><div class="jp">きみは兄弟や姉妹はいるの？</div></div></div><div class="turn" data-p="7" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">1&nbsp; I don&#x27;t have any. <span class="why ok">← 正解</span></div><div class="jp">1人もいないわ。</div></div></div><div class="turn" data-p="7" data-t="4"><span class="who m">男性</span><div class="s"><div class="en">2&nbsp; No. I can&#x27;t swim.</div><div class="jp">ううん。泳げないの。</div></div></div><div class="turn" data-p="7" data-t="5"><span class="who m">男性</span><div class="s"><div class="en">3&nbsp; Next week.</div><div class="jp">来週よ。</div></div></div>
+</div></details></section><section class="prob" id="p8">
+<h3>No.9</h3>
+<div class="player" data-p="8">
+  <button type="button" class="btn main play" data-p="8">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="8" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="8" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="8">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>出かける人に何と言う？</div>
+<div class="qq">
+<div class="chs p1" data-q="8"><button type="button" class="ch" data-q="8" data-k="1"><span class="n">1</span><span class="cj" hidden>It&#x27;s late at night.<br>夜おそいよ。</span></button><button type="button" class="ch" data-q="8" data-k="2"><span class="n">2</span><span class="cj" hidden>I studied science.<br>理科を勉強したよ。</span></button><button type="button" class="ch" data-q="8" data-k="3"><span class="n">3</span><span class="cj" hidden>Have a nice day.<br>いい一日を。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="8" disabled>答え合わせ</button><span class="result" data-q="8" aria-live="polite"></span></div>
+<div class="expl" data-q="8" hidden><div class="h">正解 <b>3</b>　いい一日を。</div><ul><li>図書館へ行く人に → <b>Have a nice day.</b></li></ul>
+<table class="ox"><tr><td class="m">1</td><td>夜おそいよ。</td><td class="m">×</td><td>朝のあいさつをしている</td></tr><tr><td class="m">2</td><td>理科を勉強したよ。</td><td class="m">×</td><td>過去の話は合わない</td></tr><tr class="o"><td class="m">3</td><td>いい一日を。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>出かける人に Have a nice day.</p></div>
+</div>
+<details class="sc" data-p="8"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="8" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 9</div></div></div><div class="turn" data-p="8" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Good morning, Mr. Lee.</div><div class="jp">おはようございます、リー先生。</div></div></div><div class="turn" data-p="8" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">Hi. Where are you going?</div><div class="jp">やあ。どこへ行くの？</div></div></div><div class="turn" data-p="8" data-t="2"><span class="who f">女性</span><div class="s"><div class="en"><mark class="ev">To the <strong class="key">library</strong>.</mark></div><div class="jp">図書館です。</div></div></div><div class="turn" data-p="8" data-t="3"><span class="who f">女性</span><div class="s"><div class="en">1&nbsp; It&#x27;s late at night.</div><div class="jp">夜おそいよ。</div></div></div><div class="turn" data-p="8" data-t="4"><span class="who f">女性</span><div class="s"><div class="en">2&nbsp; I studied science.</div><div class="jp">理科を勉強したよ。</div></div></div><div class="turn" data-p="8" data-t="5"><span class="who f">女性</span><div class="s"><div class="en">3&nbsp; Have a nice day. <span class="why ok">← 正解</span></div><div class="jp">いい一日を。</div></div></div>
+</div></details></section><section class="prob" id="p9">
+<h3>No.10</h3>
+<div class="player" data-p="9">
+  <button type="button" class="btn main play" data-p="9">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="9" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="9" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="9">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>Did she ～?（気に入った？）→ Yes / No。</div>
+<div class="qq">
+<div class="chs p1" data-q="9"><button type="button" class="ch" data-q="9" data-k="1"><span class="n">1</span><span class="cj" hidden>I like chocolate cake.<br>わたしはチョコレートケーキが好き。</span></button><button type="button" class="ch" data-q="9" data-k="2"><span class="n">2</span><span class="cj" hidden>Yes. She got many presents.<br>うん。プレゼントをたくさんもらったわ。</span></button><button type="button" class="ch" data-q="9" data-k="3"><span class="n">3</span><span class="cj" hidden>Thank you for coming.<br>来てくれてありがとう。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="9" disabled>答え合わせ</button><span class="result" data-q="9" aria-live="polite"></span></div>
+<div class="expl" data-q="9" hidden><div class="h">正解 <b>2</b>　うん。プレゼントをたくさんもらったわ。</div><ul><li>Did she like it?</li><li><b>Yes. She got many presents.</b></li></ul>
+<table class="ox"><tr><td class="m">1</td><td>わたしはチョコレートケーキが好き。</td><td class="m">×</td><td>自分の好みではない</td></tr><tr class="o"><td class="m">2</td><td>うん。プレゼントをたくさんもらったわ。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">3</td><td>来てくれてありがとう。</td><td class="m">×</td><td>相手はパーティーに来ていない</td></tr></table><p class="tip"><span class="vl">ポイント</span>Did ～? → Yes / No。</p></div>
+</div>
+<details class="sc" data-p="9"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="9" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 10</div></div></div><div class="turn" data-p="9" data-t="0"><span class="who m">男性</span><div class="s"><div class="en">How was your sister&#x27;s birthday?</div><div class="jp">お姉さん（妹）の誕生日はどうだった？</div></div></div><div class="turn" data-p="9" data-t="1"><span class="who f">女性</span><div class="s"><div class="en">We had a big party.</div><div class="jp">盛大なパーティーをしたの。</div></div></div><div class="turn" data-p="9" data-t="2"><span class="who m">男性</span><div class="s"><div class="en"><mark class="ev">Did she <strong class="key">like it</strong>?</mark></div><div class="jp">お姉さん（妹）は気に入った？</div></div></div><div class="turn" data-p="9" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">1&nbsp; I like chocolate cake.</div><div class="jp">わたしはチョコレートケーキが好き。</div></div></div><div class="turn" data-p="9" data-t="4"><span class="who m">男性</span><div class="s"><div class="en">2&nbsp; Yes. She got many presents. <span class="why ok">← 正解</span></div><div class="jp">うん。プレゼントをたくさんもらったわ。</div></div></div><div class="turn" data-p="9" data-t="5"><span class="who m">男性</span><div class="s"><div class="en">3&nbsp; Thank you for coming.</div><div class="jp">来てくれてありがとう。</div></div></div>
+</div></details></section><section class="part" id="part2"><h2>第2部</h2><p class="inst">対話と質問を聞き、その答えとして最も適切なものを1〜4の中から1つ選びなさい。（放送は2回）</p></section><section class="prob" id="p10">
+<h3>No.11</h3>
+<div class="player" data-p="10">
+  <button type="button" class="btn main play" data-p="10">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="10" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="10" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="10">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>problem（こまっていること）。</div>
+<div class="qq">
+<div class="chs" data-q="10"><button type="button" class="ch" data-q="10" data-k="1"><span class="n">1</span>She can&#x27;t find the report.<span class="cj" hidden>レポートが見つからない。</span></button><button type="button" class="ch" data-q="10" data-k="2"><span class="n">2</span>She forgot to call Max.<span class="cj" hidden>マックスに電話するのを忘れた。</span></button><button type="button" class="ch" data-q="10" data-k="3"><span class="n">3</span>The report is too long.<span class="cj" hidden>レポートが長すぎる。</span></button><button type="button" class="ch" data-q="10" data-k="4"><span class="n">4</span>Her desk is broken.<span class="cj" hidden>机がこわれている。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="10" disabled>答え合わせ</button><span class="result" data-q="10" aria-live="polite"></span></div>
+<div class="expl" data-q="10" hidden><div class="h">正解 <b>1</b>　レポートが見つからない。</div><ul><li>I <b>can't find it</b>. it＝report</li></ul>
+<table class="ox"><tr class="o"><td class="m">1</td><td>レポートが見つからない。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">2</td><td>マックスに電話するのを忘れた。</td><td class="m">×</td><td>電話の話はない</td></tr><tr><td class="m">3</td><td>レポートが長すぎる。</td><td class="m">×</td><td>長さの話はない</td></tr><tr><td class="m">4</td><td>机がこわれている。</td><td class="m">×</td><td>机はこわれていない</td></tr></table><p class="tip"><span class="vl">ポイント</span>it が何かを考える。</p></div>
+</div>
+<details class="sc" data-p="10"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="10" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 11</div></div></div><div class="turn" data-p="10" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Did you finish your report, Max?</div><div class="jp">レポートは終わった、マックス？</div></div></div><div class="turn" data-p="10" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">Yes. I put it on your desk.</div><div class="jp">うん。机の上においたよ。</div></div></div><div class="turn" data-p="10" data-t="2"><span class="who f">女性</span><div class="s"><div class="en">Really? <mark class="ev">I <strong class="key">can&#x27;t find it</strong>.</mark></div><div class="jp">本当？見つからないわ。</div></div></div><div class="turn" data-p="10" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">Oh no.</div><div class="jp">ああ、どうしよう。</div></div></div><div class="turn" data-p="10" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: What is the woman&#x27;s problem?</div><div class="jp">質問：女性の問題は何か。</div></div></div>
+</div></details></section><section class="prob" id="p11">
+<h3>No.12</h3>
+<div class="player" data-p="11">
+  <button type="button" class="btn main play" data-p="11">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="11" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="11" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="11">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>sick（具合が悪い）だった人。</div>
+<div class="qq">
+<div class="chs" data-q="11"><button type="button" class="ch" data-q="11" data-k="1"><span class="n">1</span>Ken.<span class="cj" hidden>ケン</span></button><button type="button" class="ch" data-q="11" data-k="2"><span class="n">2</span>Ken&#x27;s mother.<span class="cj" hidden>ケンのお母さん</span></button><button type="button" class="ch" data-q="11" data-k="3"><span class="n">3</span>Ken&#x27;s father.<span class="cj" hidden>ケンのお父さん</span></button><button type="button" class="ch" data-q="11" data-k="4"><span class="n">4</span>Ken&#x27;s friend.<span class="cj" hidden>ケンの友だち</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="11" disabled>答え合わせ</button><span class="result" data-q="11" aria-live="polite"></span></div>
+<div class="expl" data-q="11" hidden><div class="h">正解 <b>2</b>　ケンのお母さん</div><ul><li>My <b>mom was sick</b>.</li><li>お父さんは連れていった人。</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>ケン</td><td class="m">×</td><td>ケンではない</td></tr><tr class="o"><td class="m">2</td><td>ケンのお母さん</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">3</td><td>ケンのお父さん</td><td class="m">×</td><td>連れていった人</td></tr><tr><td class="m">4</td><td>ケンの友だち</td><td class="m">×</td><td>出てこない</td></tr></table><p class="tip"><span class="vl">ポイント</span>だれがどうしたかメモ。</p></div>
+</div>
+<details class="sc" data-p="11"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="11" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 12</div></div></div><div class="turn" data-p="11" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">How was your weekend, Ken?</div><div class="jp">週末はどうだった、ケン？</div></div></div><div class="turn" data-p="11" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">Not so good. <mark class="ev">My <strong class="key">mom was sick</strong></mark>, so my dad took her to the doctor.</div><div class="jp">あまりよくなかった。お母さんが具合が悪くて、お父さんが病院に連れていったんだ。</div></div></div><div class="turn" data-p="11" data-t="2"><span class="who f">女性</span><div class="s"><div class="en">Is she OK now?</div><div class="jp">もうだいじょうぶ？</div></div></div><div class="turn" data-p="11" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">Yes, she&#x27;s much better.</div><div class="jp">うん、ずっとよくなったよ。</div></div></div><div class="turn" data-p="11" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: Who was sick?</div><div class="jp">質問：具合が悪かったのはだれか。</div></div></div>
+</div></details></section><section class="prob" id="p12">
+<h3>No.13</h3>
+<div class="player" data-p="12">
+  <button type="button" class="btn main play" data-p="12">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="12" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="12" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="12">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>took pictures of（だれの写真）。</div>
+<div class="qq">
+<div class="chs" data-q="12"><button type="button" class="ch" data-q="12" data-k="1"><span class="n">1</span>Kim&#x27;s friends.<span class="cj" hidden>キムの友だち</span></button><button type="button" class="ch" data-q="12" data-k="2"><span class="n">2</span>Kim&#x27;s father.<span class="cj" hidden>キムのお父さん</span></button><button type="button" class="ch" data-q="12" data-k="3"><span class="n">3</span>His friends.<span class="cj" hidden>ジョーの友だち</span></button><button type="button" class="ch" data-q="12" data-k="4"><span class="n">4</span>His father.<span class="cj" hidden>ジョーのお父さん</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="12" disabled>答え合わせ</button><span class="result" data-q="12" aria-live="polite"></span></div>
+<div class="expl" data-q="12" hidden><div class="h">正解 <b>3</b>　ジョーの友だち</div><ul><li>I just took some pictures of <b>my friends</b>. my＝ジョー</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>キムの友だち</td><td class="m">×</td><td>キムの友だちではない</td></tr><tr><td class="m">2</td><td>キムのお父さん</td><td class="m">×</td><td>出てこない</td></tr><tr class="o"><td class="m">3</td><td>ジョーの友だち</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">4</td><td>ジョーのお父さん</td><td class="m">×</td><td>お父さんはカメラをくれた人</td></tr></table><p class="tip"><span class="vl">ポイント</span>my がだれのことか考える。</p></div>
+</div>
+<details class="sc" data-p="12"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="12" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 13</div></div></div><div class="turn" data-p="12" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Hi, Joe. Is that a new camera?</div><div class="jp">こんにちは、ジョー。それ新しいカメラ？</div></div></div><div class="turn" data-p="12" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">Yes, Kim. My dad gave it to me.</div><div class="jp">うん、キム。お父さんがくれたんだ。</div></div></div><div class="turn" data-p="12" data-t="2"><span class="who f">女性</span><div class="s"><div class="en">Do you like it?</div><div class="jp">気に入ってる？</div></div></div><div class="turn" data-p="12" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">Yeah, it&#x27;s great. <mark class="ev">I just took some pictures of <strong class="key">my friends</strong>.</mark></div><div class="jp">うん、最高だよ。ちょうど友だちの写真をとったところなんだ。</div></div></div><div class="turn" data-p="12" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: Who did Joe take pictures of?</div><div class="jp">質問：ジョーはだれの写真をとったか。</div></div></div>
+</div></details></section><section class="prob" id="p13">
+<h3>No.14</h3>
+<div class="player" data-p="13">
+  <button type="button" class="btn main play" data-p="13">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="13" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="13" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="13">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>Why（なぜ）→ 理由。</div>
+<div class="qq">
+<div class="chs" data-q="13"><button type="button" class="ch" data-q="13" data-k="1"><span class="n">1</span>Because he is sick.<span class="cj" hidden>具合が悪いから。</span></button><button type="button" class="ch" data-q="13" data-k="2"><span class="n">2</span>Because he broke his leg.<span class="cj" hidden>足を骨折したから。</span></button><button type="button" class="ch" data-q="13" data-k="3"><span class="n">3</span>To talk to his doctor.<span class="cj" hidden>医者と話すため。</span></button><button type="button" class="ch" data-q="13" data-k="4"><span class="n">4</span>To visit his grandmother.<span class="cj" hidden>おばあちゃんを訪ねるため。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="13" disabled>答え合わせ</button><span class="result" data-q="13" aria-live="polite"></span></div>
+<div class="expl" data-q="13" hidden><div class="h">正解 <b>4</b>　おばあちゃんを訪ねるため。</div><ul><li>I'm going to <b>visit her</b>. her＝grandmother</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>具合が悪いから。</td><td class="m">×</td><td>No と言っている</td></tr><tr><td class="m">2</td><td>足を骨折したから。</td><td class="m">×</td><td>骨折したのはおばあちゃん</td></tr><tr><td class="m">3</td><td>医者と話すため。</td><td class="m">×</td><td>医者の話ではない</td></tr><tr class="o"><td class="m">4</td><td>おばあちゃんを訪ねるため。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>so のあとが目的。</p></div>
+</div>
+<details class="sc" data-p="13"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="13" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 14</div></div></div><div class="turn" data-p="13" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Where are you going?</div><div class="jp">どこへ行くの？</div></div></div><div class="turn" data-p="13" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">I&#x27;m going to the hospital.</div><div class="jp">病院だよ。</div></div></div><div class="turn" data-p="13" data-t="2"><span class="who f">女性</span><div class="s"><div class="en">Why? Are you sick?</div><div class="jp">どうして？具合が悪いの？</div></div></div><div class="turn" data-p="13" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">No. My grandmother broke her leg, <mark class="ev">so I&#x27;m going to <strong class="key">visit her</strong></mark>.</div><div class="jp">ううん。おばあちゃんが足を骨折したから、お見舞いに行くんだ。</div></div></div><div class="turn" data-p="13" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: Why is the man going to the hospital?</div><div class="jp">質問：男性はなぜ病院に行くのか。</div></div></div>
+</div></details></section><section class="prob" id="p14">
+<h3>No.15</h3>
+<div class="player" data-p="14">
+  <button type="button" class="btn main play" data-p="14">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="14" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="14" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="14">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>by Friday（金曜日までに）すること。</div>
+<div class="qq">
+<div class="chs" data-q="14"><button type="button" class="ch" data-q="14" data-k="1"><span class="n">1</span>Take a test.<span class="cj" hidden>テストを受ける。</span></button><button type="button" class="ch" data-q="14" data-k="2"><span class="n">2</span>Talk to their history teacher.<span class="cj" hidden>歴史の先生と話す。</span></button><button type="button" class="ch" data-q="14" data-k="3"><span class="n">3</span>Clean their classroom.<span class="cj" hidden>教室をそうじする。</span></button><button type="button" class="ch" data-q="14" data-k="4"><span class="n">4</span>Finish their reports.<span class="cj" hidden>レポートを終わらせる。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="14" disabled>答え合わせ</button><span class="result" data-q="14" aria-live="polite"></span></div>
+<div class="expl" data-q="14" hidden><div class="h">正解 <b>4</b>　レポートを終わらせる。</div><ul><li>We need to <b>finish them</b> by Friday. them＝reports</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>テストを受ける。</td><td class="m">×</td><td>テストではない</td></tr><tr><td class="m">2</td><td>歴史の先生と話す。</td><td class="m">×</td><td>先生と話す話はない</td></tr><tr><td class="m">3</td><td>教室をそうじする。</td><td class="m">×</td><td>そうじの話はない</td></tr><tr class="o"><td class="m">4</td><td>レポートを終わらせる。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>them が何かを考える。</p></div>
+</div>
+<details class="sc" data-p="14"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="14" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 15</div></div></div><div class="turn" data-p="14" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Did you start writing your history report today?</div><div class="jp">今日、歴史のレポートを書き始めた？</div></div></div><div class="turn" data-p="14" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">No. How about you?</div><div class="jp">ううん。きみは？</div></div></div><div class="turn" data-p="14" data-t="2"><span class="who f">女性</span><div class="s"><div class="en">No. <mark class="ev">We need to <strong class="key">finish them</strong> by Friday.</mark></div><div class="jp">ううん。金曜日までに終わらせないといけないね。</div></div></div><div class="turn" data-p="14" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">I&#x27;ll write mine before class tomorrow.</div><div class="jp">ぼくは明日授業の前に書くよ。</div></div></div><div class="turn" data-p="14" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: What do they need to do by Friday?</div><div class="jp">質問：2人は金曜日までに何をする必要があるか。</div></div></div>
+</div></details></section><section class="prob" id="p15">
+<h3>No.16</h3>
+<div class="player" data-p="15">
+  <button type="button" class="btn main play" data-p="15">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="15" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="15" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="15">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>男の子がほしいもの。</div>
+<div class="qq">
+<div class="chs" data-q="15"><button type="button" class="ch" data-q="15" data-k="1"><span class="n">1</span>A toy dog.<span class="cj" hidden>おもちゃの犬</span></button><button type="button" class="ch" data-q="15" data-k="2"><span class="n">2</span>A robot.<span class="cj" hidden>ロボット</span></button><button type="button" class="ch" data-q="15" data-k="3"><span class="n">3</span>A toy car.<span class="cj" hidden>おもちゃの車</span></button><button type="button" class="ch" data-q="15" data-k="4"><span class="n">4</span>A toy plane.<span class="cj" hidden>おもちゃの飛行機</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="15" disabled>答え合わせ</button><span class="result" data-q="15" aria-live="polite"></span></div>
+<div class="expl" data-q="15" hidden><div class="h">正解 <b>3</b>　おもちゃの車</div><ul><li>I want a <b>toy car</b>. → No, I like cars.（変わらない）</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>おもちゃの犬</td><td class="m">×</td><td>出てこない</td></tr><tr><td class="m">2</td><td>ロボット</td><td class="m">×</td><td>出てこない</td></tr><tr class="o"><td class="m">3</td><td>おもちゃの車</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">4</td><td>おもちゃの飛行機</td><td class="m">×</td><td>出てこない</td></tr></table><p class="tip"><span class="vl">ポイント</span>No で気持ちは変わらない。</p></div>
+</div>
+<details class="sc" data-p="15"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="15" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 16</div></div></div><div class="turn" data-p="15" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">You can pick one toy from here.</div><div class="jp">ここからおもちゃを1つ選んでいいわよ。</div></div></div><div class="turn" data-p="15" data-t="1"><span class="who m">男性</span><div class="s"><div class="en"><mark class="ev">I want a <strong class="key">toy car</strong>.</mark></div><div class="jp">おもちゃの車がほしい。</div></div></div><div class="turn" data-p="15" data-t="2"><span class="who f">女性</span><div class="s"><div class="en">You already have one. How about another toy?</div><div class="jp">もう1つ持っているでしょ。ほかのおもちゃはどう？</div></div></div><div class="turn" data-p="15" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">No, I like cars.</div><div class="jp">いやだ、車が好きなんだ。</div></div></div><div class="turn" data-p="15" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: Which toy does the boy want?</div><div class="jp">質問：男の子はどのおもちゃがほしいか。</div></div></div>
+</div></details></section><section class="prob" id="p16">
+<h3>No.17</h3>
+<div class="player" data-p="16">
+  <button type="button" class="btn main play" data-p="16">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="16" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="16" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="16">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>today（今日）の試合。</div>
+<div class="qq">
+<div class="chs" data-q="16"><button type="button" class="ch" data-q="16" data-k="1"><span class="n">1</span>A tennis game.<span class="cj" hidden>テニスの試合</span></button><button type="button" class="ch" data-q="16" data-k="2"><span class="n">2</span>A soccer game.<span class="cj" hidden>サッカーの試合</span></button><button type="button" class="ch" data-q="16" data-k="3"><span class="n">3</span>A basketball game.<span class="cj" hidden>バスケットボールの試合</span></button><button type="button" class="ch" data-q="16" data-k="4"><span class="n">4</span>A baseball game.<span class="cj" hidden>野球の試合</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="16" disabled>答え合わせ</button><span class="result" data-q="16" aria-live="polite"></span></div>
+<div class="expl" data-q="16" hidden><div class="h">正解 <b>4</b>　野球の試合</div><ul><li>今日＝<b>野球</b>、水曜＝サッカー、金曜＝テニス</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>テニスの試合</td><td class="m">×</td><td>金曜日</td></tr><tr><td class="m">2</td><td>サッカーの試合</td><td class="m">×</td><td>水曜日</td></tr><tr><td class="m">3</td><td>バスケットボールの試合</td><td class="m">×</td><td>出てこない</td></tr><tr class="o"><td class="m">4</td><td>野球の試合</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>曜日ごとにメモ。</p></div>
+</div>
+<details class="sc" data-p="16"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="16" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 17</div></div></div><div class="turn" data-p="16" data-t="0"><span class="who m">男性</span><div class="s"><div class="en"><mark class="ev">You have a <strong class="key">baseball game today</strong>, right?</mark></div><div class="jp">今日は野球の試合だよね？</div></div></div><div class="turn" data-p="16" data-t="1"><span class="who f">女性</span><div class="s"><div class="en">Yes. I also have a soccer game on Wednesday.</div><div class="jp">うん。水曜日にはサッカーの試合もあるの。</div></div></div><div class="turn" data-p="16" data-t="2"><span class="who m">男性</span><div class="s"><div class="en">Is your tennis game on Friday?</div><div class="jp">テニスの試合は金曜日？</div></div></div><div class="turn" data-p="16" data-t="3"><span class="who f">女性</span><div class="s"><div class="en">That&#x27;s right.</div><div class="jp">そうよ。</div></div></div><div class="turn" data-p="16" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: Which game does the girl have today?</div><div class="jp">質問：女の子は今日何の試合があるか。</div></div></div>
+</div></details></section><section class="prob" id="p17">
+<h3>No.18</h3>
+<div class="player" data-p="17">
+  <button type="button" class="btn main play" data-p="17">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="17" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="17" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="17">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>数を聞く。</div>
+<div class="qq">
+<div class="chs" data-q="17"><button type="button" class="ch" data-q="17" data-k="1"><span class="n">1</span>One.<span class="cj" hidden>1ぴき</span></button><button type="button" class="ch" data-q="17" data-k="2"><span class="n">2</span>Two.<span class="cj" hidden>2ひき</span></button><button type="button" class="ch" data-q="17" data-k="3"><span class="n">3</span>Three.<span class="cj" hidden>3びき</span></button><button type="button" class="ch" data-q="17" data-k="4"><span class="n">4</span>Four.<span class="cj" hidden>4ひき</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="17" disabled>答え合わせ</button><span class="result" data-q="17" aria-live="polite"></span></div>
+<div class="expl" data-q="17" hidden><div class="h">正解 <b>3</b>　3びき</div><ul><li>犬＋ねこ＋鳥 → <b>So I have three pets.</b></li></ul>
+<table class="ox"><tr><td class="m">1</td><td>1ぴき</td><td class="m">×</td><td>犬だけではない</td></tr><tr><td class="m">2</td><td>2ひき</td><td class="m">×</td><td>ねこと鳥だけではない</td></tr><tr class="o"><td class="m">3</td><td>3びき</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">4</td><td>4ひき</td><td class="m">×</td><td>4ではない</td></tr></table><p class="tip"><span class="vl">ポイント</span>最後にまとめて言うことが多い。</p></div>
+</div>
+<details class="sc" data-p="17"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="17" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 18</div></div></div><div class="turn" data-p="17" data-t="0"><span class="who m">男性</span><div class="s"><div class="en">You have a dog, right, Mia?</div><div class="jp">犬を飼っているよね、ミア？</div></div></div><div class="turn" data-p="17" data-t="1"><span class="who f">女性</span><div class="s"><div class="en">Yes, I do.</div><div class="jp">うん。</div></div></div><div class="turn" data-p="17" data-t="2"><span class="who m">男性</span><div class="s"><div class="en">What other pets do you have?</div><div class="jp">ほかにどんなペットがいるの？</div></div></div><div class="turn" data-p="17" data-t="3"><span class="who f">女性</span><div class="s"><div class="en">A cat and a bird. <mark class="ev">So I have <strong class="key">three pets</strong>.</mark></div><div class="jp">ねこと鳥。だからペットは3びきよ。</div></div></div><div class="turn" data-p="17" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: How many pets does Mia have?</div><div class="jp">質問：ミアはペットを何びき飼っているか。</div></div></div>
+</div></details></section><section class="prob" id="p18">
+<h3>No.19</h3>
+<div class="player" data-p="18">
+  <button type="button" class="btn main play" data-p="18">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="18" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="18" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="18">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>最後に決まった店。</div>
+<div class="qq">
+<div class="chs" data-q="18"><button type="button" class="ch" data-q="18" data-k="1"><span class="n">1</span>To a Chinese restaurant.<span class="cj" hidden>中華料理店へ</span></button><button type="button" class="ch" data-q="18" data-k="2"><span class="n">2</span>To a Japanese restaurant.<span class="cj" hidden>日本料理店へ</span></button><button type="button" class="ch" data-q="18" data-k="3"><span class="n">3</span>To a Spanish restaurant.<span class="cj" hidden>スペイン料理店へ</span></button><button type="button" class="ch" data-q="18" data-k="4"><span class="n">4</span>To an Italian restaurant.<span class="cj" hidden>イタリア料理店へ</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="18" disabled>答え合わせ</button><span class="result" data-q="18" aria-live="polite"></span></div>
+<div class="expl" data-q="18" hidden><div class="h">正解 <b>4</b>　イタリア料理店へ</div><ul><li>Let's go to an <b>Italian restaurant</b>.</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>中華料理店へ</td><td class="m">×</td><td>出てこない</td></tr><tr><td class="m">2</td><td>日本料理店へ</td><td class="m">×</td><td>No と言った</td></tr><tr><td class="m">3</td><td>スペイン料理店へ</td><td class="m">×</td><td>出てこない</td></tr><tr class="o"><td class="m">4</td><td>イタリア料理店へ</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>最後の Let's ～ で決まる。</p></div>
+</div>
+<details class="sc" data-p="18"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="18" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 19</div></div></div><div class="turn" data-p="18" data-t="0"><span class="who m">男性</span><div class="s"><div class="en">Can we go to a Japanese restaurant for dinner?</div><div class="jp">夕食に日本料理店に行かない？</div></div></div><div class="turn" data-p="18" data-t="1"><span class="who f">女性</span><div class="s"><div class="en">No, I had Japanese food for lunch.</div><div class="jp">いや、お昼に日本料理を食べたの。</div></div></div><div class="turn" data-p="18" data-t="2"><span class="who m">男性</span><div class="s"><div class="en">Where should we go?</div><div class="jp">どこに行こうか？</div></div></div><div class="turn" data-p="18" data-t="3"><span class="who f">女性</span><div class="s"><div class="en"><mark class="ev">Let&#x27;s go to an <strong class="key">Italian restaurant</strong>.</mark></div><div class="jp">イタリア料理店に行きましょう。</div></div></div><div class="turn" data-p="18" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: Where will they go for dinner?</div><div class="jp">質問：2人は夕食にどこへ行くか。</div></div></div>
+</div></details></section><section class="prob" id="p19">
+<h3>No.20</h3>
+<div class="player" data-p="19">
+  <button type="button" class="btn main play" data-p="19">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="19" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="19" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="19">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>tomorrow（明日）会う場所。</div>
+<div class="qq">
+<div class="chs" data-q="19"><button type="button" class="ch" data-q="19" data-k="1"><span class="n">1</span>At school.<span class="cj" hidden>学校で</span></button><button type="button" class="ch" data-q="19" data-k="2"><span class="n">2</span>At the girl&#x27;s house.<span class="cj" hidden>女の子の家で</span></button><button type="button" class="ch" data-q="19" data-k="3"><span class="n">3</span>At the library.<span class="cj" hidden>図書館で</span></button><button type="button" class="ch" data-q="19" data-k="4"><span class="n">4</span>At the boy&#x27;s house.<span class="cj" hidden>男の子の家で</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="19" disabled>答え合わせ</button><span class="result" data-q="19" aria-live="polite"></span></div>
+<div class="expl" data-q="19" hidden><div class="h">正解 <b>1</b>　学校で</div><ul><li>How about tomorrow? We can meet <b>at school</b>.</li><li>図書館＝今日のミーティング。</li></ul>
+<table class="ox"><tr class="o"><td class="m">1</td><td>学校で</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">2</td><td>女の子の家で</td><td class="m">×</td><td>出てこない</td></tr><tr><td class="m">3</td><td>図書館で</td><td class="m">×</td><td>今日の男の子の予定</td></tr><tr><td class="m">4</td><td>男の子の家で</td><td class="m">×</td><td>出てこない</td></tr></table><p class="tip"><span class="vl">ポイント</span>today と tomorrow を区別。</p></div>
+</div>
+<details class="sc" data-p="19"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="19" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 20</div></div></div><div class="turn" data-p="19" data-t="0"><span class="who f">女性</span><div class="s"><div class="en">Can we study together today?</div><div class="jp">今日いっしょに勉強しない？</div></div></div><div class="turn" data-p="19" data-t="1"><span class="who m">男性</span><div class="s"><div class="en">I can&#x27;t. I have a meeting at the library.</div><div class="jp">できないんだ。図書館でミーティングがあるんだ。</div></div></div><div class="turn" data-p="19" data-t="2"><span class="who f">女性</span><div class="s"><div class="en">How about tomorrow? <mark class="ev">We can meet <strong class="key">at school</strong>.</mark></div><div class="jp">明日はどう？学校で会えるよ。</div></div></div><div class="turn" data-p="19" data-t="3"><span class="who m">男性</span><div class="s"><div class="en">OK. Let&#x27;s meet at two.</div><div class="jp">いいよ。2時に会おう。</div></div></div><div class="turn" data-p="19" data-t="4"><span class="who q">質問</span><div class="s"><div class="en">Question: Where will they meet tomorrow?</div><div class="jp">質問：2人は明日どこで会うか。</div></div></div>
+</div></details></section><section class="part" id="part3"><h2>第3部</h2><p class="inst">英文と質問を聞き、その答えとして最も適切なものを1〜4の中から1つ選びなさい。（放送は2回）</p></section><section class="prob" id="p20">
+<h3>No.21</h3>
+<div class="player" data-p="20">
+  <button type="button" class="btn main play" data-p="20">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="20" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="20" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="20">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>this weekend（今週末）。</div>
+<div class="qq">
+<div class="chs" data-q="20"><button type="button" class="ch" data-q="20" data-k="1"><span class="n">1</span>Visit her friend.<span class="cj" hidden>友だちを訪ねる。</span></button><button type="button" class="ch" data-q="20" data-k="2"><span class="n">2</span>Go shopping.<span class="cj" hidden>買い物に行く。</span></button><button type="button" class="ch" data-q="20" data-k="3"><span class="n">3</span>Go to a party.<span class="cj" hidden>パーティーに行く。</span></button><button type="button" class="ch" data-q="20" data-k="4"><span class="n">4</span>Make a cake.<span class="cj" hidden>ケーキを作る。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="20" disabled>答え合わせ</button><span class="result" data-q="20" aria-live="polite"></span></div>
+<div class="expl" data-q="20" hidden><div class="h">正解 <b>2</b>　買い物に行く。</div><ul><li>go to the new <b>shopping center</b> → buy a present → 買い物</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>友だちを訪ねる。</td><td class="m">×</td><td>友だちとは「いっしょに行く」</td></tr><tr class="o"><td class="m">2</td><td>買い物に行く。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">3</td><td>パーティーに行く。</td><td class="m">×</td><td>パーティーの話はない</td></tr><tr><td class="m">4</td><td>ケーキを作る。</td><td class="m">×</td><td>ケーキの話はない</td></tr></table><p class="tip"><span class="vl">ポイント</span>shopping center＝買い物の場所。</p></div>
+</div>
+<details class="sc" data-p="20"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="20" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 21</div></div></div><div class="turn" data-p="20" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en">Emma enjoys shopping. <mark class="ev">This weekend she will go to the new <strong class="key">shopping center</strong> with her friend.</mark> She is going to buy a birthday present for her mother.</div><div class="jp">エマは買い物が好きだ。今週末、友だちと新しいショッピングセンターに行く。お母さんへの誕生日プレゼントを買うつもりだ。</div></div></div><div class="turn" data-p="20" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: What will Emma do this weekend?</div><div class="jp">質問：エマは今週末何をするか。</div></div></div>
+</div></details></section><section class="prob" id="p21">
+<h3>No.22</h3>
+<div class="player" data-p="21">
+  <button type="button" class="btn main play" data-p="21">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="21" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="21" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="21">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>話題を聞く。</div>
+<div class="qq">
+<div class="chs" data-q="21"><button type="button" class="ch" data-q="21" data-k="1"><span class="n">1</span>Her vegetable garden.<span class="cj" hidden>野菜畑</span></button><button type="button" class="ch" data-q="21" data-k="2"><span class="n">2</span>A cooking class.<span class="cj" hidden>料理教室</span></button><button type="button" class="ch" data-q="21" data-k="3"><span class="n">3</span>A restaurant.<span class="cj" hidden>レストラン</span></button><button type="button" class="ch" data-q="21" data-k="4"><span class="n">4</span>Her new house.<span class="cj" hidden>新しい家</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="21" disabled>答え合わせ</button><span class="result" data-q="21" aria-live="polite"></span></div>
+<div class="expl" data-q="21" hidden><div class="h">正解 <b>3</b>　レストラン</div><ul><li>my favorite curry <b>restaurant</b> の話。</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>野菜畑</td><td class="m">×</td><td>野菜カレーの話</td></tr><tr><td class="m">2</td><td>料理教室</td><td class="m">×</td><td>出てこない</td></tr><tr class="o"><td class="m">3</td><td>レストラン</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">4</td><td>新しい家</td><td class="m">×</td><td>家は場所の目印</td></tr></table><p class="tip"><span class="vl">ポイント</span>全体の話題を選ぶ。</p></div>
+</div>
+<details class="sc" data-p="21"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="21" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 22</div></div></div><div class="turn" data-p="21" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en"><mark class="ev">My parents and I went to my favorite <strong class="key">curry restaurant</strong> last night.</mark> It&#x27;s near our house. The vegetable curry is really good.</div><div class="jp">両親とわたしは昨夜、大好きなカレー店に行った。家の近くにある。野菜カレーが本当においしい。</div></div></div><div class="turn" data-p="21" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: What is the girl talking about?</div><div class="jp">質問：女の子は何について話しているか。</div></div></div>
+</div></details></section><section class="prob" id="p22">
+<h3>No.23</h3>
+<div class="player" data-p="22">
+  <button type="button" class="btn main play" data-p="22">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="22" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="22" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="22">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>today（今日）にしたこと。</div>
+<div class="qq">
+<div class="chs" data-q="22"><button type="button" class="ch" data-q="22" data-k="1"><span class="n">1</span>They played tennis.<span class="cj" hidden>テニスをした。</span></button><button type="button" class="ch" data-q="22" data-k="2"><span class="n">2</span>They saw a movie.<span class="cj" hidden>映画を見た。</span></button><button type="button" class="ch" data-q="22" data-k="3"><span class="n">3</span>They went shopping.<span class="cj" hidden>買い物に行った。</span></button><button type="button" class="ch" data-q="22" data-k="4"><span class="n">4</span>They went to the library.<span class="cj" hidden>図書館に行った。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="22" disabled>答え合わせ</button><span class="result" data-q="22" aria-live="polite"></span></div>
+<div class="expl" data-q="22" hidden><div class="h">正解 <b>3</b>　買い物に行った。</div><ul><li>Today, it rained, so they <b>went to a shopping mall</b>.</li><li>テニス＝ふだん。</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>テニスをした。</td><td class="m">×</td><td>ふだんすること</td></tr><tr><td class="m">2</td><td>映画を見た。</td><td class="m">×</td><td>出てこない</td></tr><tr class="o"><td class="m">3</td><td>買い物に行った。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">4</td><td>図書館に行った。</td><td class="m">×</td><td>本は買ったが図書館ではない</td></tr></table><p class="tip"><span class="vl">ポイント</span>so のあとが今日したこと。</p></div>
+</div>
+<details class="sc" data-p="22"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="22" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 23</div></div></div><div class="turn" data-p="22" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en">Kathy and Mary play tennis together on Saturday mornings. Today, it rained, <mark class="ev">so they went to a <strong class="key">shopping mall</strong></mark>. They bought some books there.</div><div class="jp">キャシーとメアリーは土曜日の朝にいっしょにテニスをする。今日は雨だったので、ショッピングモールに行った。そこで本を買った。</div></div></div><div class="turn" data-p="22" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: What did Kathy and Mary do today?</div><div class="jp">質問：キャシーとメアリーは今日何をしたか。</div></div></div>
+</div></details></section><section class="prob" id="p23">
+<h3>No.24</h3>
+<div class="player" data-p="23">
+  <button type="button" class="btn main play" data-p="23">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="23" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="23" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="23">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>often go（よく行く）場所。</div>
+<div class="qq">
+<div class="chs" data-q="23"><button type="button" class="ch" data-q="23" data-k="1"><span class="n">1</span>To the library.<span class="cj" hidden>図書館へ</span></button><button type="button" class="ch" data-q="23" data-k="2"><span class="n">2</span>To a big game.<span class="cj" hidden>大きな試合へ</span></button><button type="button" class="ch" data-q="23" data-k="3"><span class="n">3</span>To the computer club.<span class="cj" hidden>コンピュータークラブへ</span></button><button type="button" class="ch" data-q="23" data-k="4"><span class="n">4</span>To his friend&#x27;s house.<span class="cj" hidden>友だちの家へ</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="23" disabled>答え合わせ</button><span class="result" data-q="23" aria-live="polite"></span></div>
+<div class="expl" data-q="23" hidden><div class="h">正解 <b>4</b>　友だちの家へ</div><ul><li>I often go to my friend <b>Andrew's house</b>.</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>図書館へ</td><td class="m">×</td><td>出てこない</td></tr><tr><td class="m">2</td><td>大きな試合へ</td><td class="m">×</td><td>出てこない</td></tr><tr><td class="m">3</td><td>コンピュータークラブへ</td><td class="m">×</td><td>computer はゲームの話</td></tr><tr class="o"><td class="m">4</td><td>友だちの家へ</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>computer にひっかからない。</p></div>
+</div>
+<details class="sc" data-p="23"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="23" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 24</div></div></div><div class="turn" data-p="23" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en">After school, <mark class="ev">I often go to my friend <strong class="key">Andrew&#x27;s house</strong></mark>, and we study together. Sometimes we play computer games, too. Andrew has lots of great games.</div><div class="jp">放課後、ぼくはよく友だちのアンドリューの家に行って、いっしょに勉強する。ときどきコンピューターゲームもする。アンドリューはすごいゲームをたくさん持っている。</div></div></div><div class="turn" data-p="23" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: Where does the boy often go after school?</div><div class="jp">質問：男の子は放課後よくどこへ行くか。</div></div></div>
+</div></details></section><section class="prob" id="p24">
+<h3>No.25</h3>
+<div class="player" data-p="24">
+  <button type="button" class="btn main play" data-p="24">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="24" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="24" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="24">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>人と作ったものをメモ。</div>
+<div class="qq">
+<div class="chs" data-q="24"><button type="button" class="ch" data-q="24" data-k="1"><span class="n">1</span>Wendy.<span class="cj" hidden>ウェンディ</span></button><button type="button" class="ch" data-q="24" data-k="2"><span class="n">2</span>Wendy&#x27;s husband.<span class="cj" hidden>ウェンディの夫</span></button><button type="button" class="ch" data-q="24" data-k="3"><span class="n">3</span>Julie.<span class="cj" hidden>ジュリー</span></button><button type="button" class="ch" data-q="24" data-k="4"><span class="n">4</span>Julie&#x27;s husband.<span class="cj" hidden>ジュリーの夫</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="24" disabled>答え合わせ</button><span class="result" data-q="24" aria-live="polite"></span></div>
+<div class="expl" data-q="24" hidden><div class="h">正解 <b>2</b>　ウェンディの夫</div><ul><li>ウェンディ＝パスタ、<b>夫＝野菜スープ</b>、ジュリー＝飲み物とケーキ</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>ウェンディ</td><td class="m">×</td><td>パスタを作った</td></tr><tr class="o"><td class="m">2</td><td>ウェンディの夫</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">3</td><td>ジュリー</td><td class="m">×</td><td>飲み物とケーキ</td></tr><tr><td class="m">4</td><td>ジュリーの夫</td><td class="m">×</td><td>出てこない</td></tr></table><p class="tip"><span class="vl">ポイント</span>「だれ＝何」をセットで。</p></div>
+</div>
+<details class="sc" data-p="24"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="24" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 25</div></div></div><div class="turn" data-p="24" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en">Wendy had a party at her house yesterday. She made pasta, and <mark class="ev"><strong class="key">her husband</strong> made vegetable soup</mark>. Her friend Julie brought drinks and cake.</div><div class="jp">ウェンディは昨日、家でパーティーをした。パスタを作り、夫が野菜スープを作った。友だちのジュリーが飲み物とケーキを持ってきた。</div></div></div><div class="turn" data-p="24" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: Who made vegetable soup?</div><div class="jp">質問：野菜スープを作ったのはだれか。</div></div></div>
+</div></details></section><section class="prob" id="p25">
+<h3>No.26</h3>
+<div class="player" data-p="25">
+  <button type="button" class="btn main play" data-p="25">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="25" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="25" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="25">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>today（今日）すること。</div>
+<div class="qq">
+<div class="chs" data-q="25"><button type="button" class="ch" data-q="25" data-k="1"><span class="n">1</span>Go to the library.<span class="cj" hidden>図書館に行く。</span></button><button type="button" class="ch" data-q="25" data-k="2"><span class="n">2</span>Help her mother.<span class="cj" hidden>お母さんを手伝う。</span></button><button type="button" class="ch" data-q="25" data-k="3"><span class="n">3</span>Call her friend.<span class="cj" hidden>友だちに電話する。</span></button><button type="button" class="ch" data-q="25" data-k="4"><span class="n">4</span>Read a book at home.<span class="cj" hidden>家で本を読む。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="25" disabled>答え合わせ</button><span class="result" data-q="25" aria-live="polite"></span></div>
+<div class="expl" data-q="25" hidden><div class="h">正解 <b>4</b>　家で本を読む。</div><ul><li>Today, she will <b>read a book at home</b>.</li><li>図書館＝よく行く所。</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>図書館に行く。</td><td class="m">×</td><td>ふだんのこと</td></tr><tr><td class="m">2</td><td>お母さんを手伝う。</td><td class="m">×</td><td>出てこない</td></tr><tr><td class="m">3</td><td>友だちに電話する。</td><td class="m">×</td><td>出てこない</td></tr><tr class="o"><td class="m">4</td><td>家で本を読む。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>often と today を区別。</p></div>
+</div>
+<details class="sc" data-p="25"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="25" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 26</div></div></div><div class="turn" data-p="25" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en">Emi likes reading. She often goes to the library. <mark class="ev">Today, she will <strong class="key">read a book at home</strong> after school.</mark></div><div class="jp">エミは読書が好きだ。よく図書館に行く。今日は放課後、家で本を読む。</div></div></div><div class="turn" data-p="25" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: What will Emi do today?</div><div class="jp">質問：エミは今日何をするか。</div></div></div>
+</div></details></section><section class="prob" id="p26">
+<h3>No.27</h3>
+<div class="player" data-p="26">
+  <button type="button" class="btn main play" data-p="26">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="26" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="26" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="26">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>yesterday afternoon。</div>
+<div class="qq">
+<div class="chs" data-q="26"><button type="button" class="ch" data-q="26" data-k="1"><span class="n">1</span>He read books.<span class="cj" hidden>本を読んだ。</span></button><button type="button" class="ch" data-q="26" data-k="2"><span class="n">2</span>He rode his bike.<span class="cj" hidden>自転車に乗った。</span></button><button type="button" class="ch" data-q="26" data-k="3"><span class="n">3</span>He played soccer.<span class="cj" hidden>サッカーをした。</span></button><button type="button" class="ch" data-q="26" data-k="4"><span class="n">4</span>He did his homework.<span class="cj" hidden>宿題をした。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="26" disabled>答え合わせ</button><span class="result" data-q="26" aria-live="polite"></span></div>
+<div class="expl" data-q="26" hidden><div class="h">正解 <b>1</b>　本を読んだ。</div><ul><li>But it rained yesterday, so he stayed at home and <b>read books</b>.</li></ul>
+<table class="ox"><tr class="o"><td class="m">1</td><td>本を読んだ。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">2</td><td>自転車に乗った。</td><td class="m">×</td><td>ふだんのこと</td></tr><tr><td class="m">3</td><td>サッカーをした。</td><td class="m">×</td><td>ふだんのこと</td></tr><tr><td class="m">4</td><td>宿題をした。</td><td class="m">×</td><td>出てこない</td></tr></table><p class="tip"><span class="vl">ポイント</span>But のあとが昨日のこと。</p></div>
+</div>
+<details class="sc" data-p="26"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="26" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 27</div></div></div><div class="turn" data-p="26" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en">Jack usually plays soccer or rides his bike with his friends after school. But it rained yesterday, <mark class="ev">so he stayed at home and <strong class="key">read books</strong> in the afternoon</mark>.</div><div class="jp">ジャックはふだん放課後に友だちとサッカーをしたり自転車に乗ったりする。でも昨日は雨だったので、午後は家にいて本を読んだ。</div></div></div><div class="turn" data-p="26" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: What did Jack do yesterday afternoon?</div><div class="jp">質問：ジャックは昨日の午後何をしたか。</div></div></div>
+</div></details></section><section class="prob" id="p27">
+<h3>No.28</h3>
+<div class="player" data-p="27">
+  <button type="button" class="btn main play" data-p="27">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="27" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="27" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="27">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>女の子（わたし）がしたこと。</div>
+<div class="qq">
+<div class="chs" data-q="27"><button type="button" class="ch" data-q="27" data-k="1"><span class="n">1</span>She made lunch.<span class="cj" hidden>お昼を作った。</span></button><button type="button" class="ch" data-q="27" data-k="2"><span class="n">2</span>She visited her grandmother.<span class="cj" hidden>祖母を訪ねた。</span></button><button type="button" class="ch" data-q="27" data-k="3"><span class="n">3</span>She cleaned her house.<span class="cj" hidden>家をそうじした。</span></button><button type="button" class="ch" data-q="27" data-k="4"><span class="n">4</span>She met Anna&#x27;s father.<span class="cj" hidden>アンナのお父さんに会った。</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="27" disabled>答え合わせ</button><span class="result" data-q="27" aria-live="polite"></span></div>
+<div class="expl" data-q="27" hidden><div class="h">正解 <b>3</b>　家をそうじした。</div><ul><li>so <b>I cleaned my house</b>.</li><li>お昼を作ったのは父。祖母は来た側。</li></ul>
+<table class="ox"><tr><td class="m">1</td><td>お昼を作った。</td><td class="m">×</td><td>作ったのは父</td></tr><tr><td class="m">2</td><td>祖母を訪ねた。</td><td class="m">×</td><td>祖母が来た</td></tr><tr class="o"><td class="m">3</td><td>家をそうじした。</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">4</td><td>アンナのお父さんに会った。</td><td class="m">×</td><td>出てこない</td></tr></table><p class="tip"><span class="vl">ポイント</span>I（わたし）のした動作を追う。</p></div>
+</div>
+<details class="sc" data-p="27"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="27" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 28</div></div></div><div class="turn" data-p="27" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en">Yesterday, my father made lunch for Anna and me. My mother and brother were not home. My grandmother came to visit me, <mark class="ev">so I <strong class="key">cleaned my house</strong></mark>. Anna helped me.</div><div class="jp">昨日、父がアンナとわたしにお昼を作ってくれた。母と兄（弟）は家にいなかった。祖母が来るので、わたしは家をそうじした。アンナが手伝ってくれた。</div></div></div><div class="turn" data-p="27" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: What did the girl do yesterday?</div><div class="jp">質問：女の子は昨日何をしたか。</div></div></div>
+</div></details></section><section class="prob" id="p28">
+<h3>No.29</h3>
+<div class="player" data-p="28">
+  <button type="button" class="btn main play" data-p="28">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="28" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="28" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="28">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>usually（ふだん）の行き方。</div>
+<div class="qq">
+<div class="chs" data-q="28"><button type="button" class="ch" data-q="28" data-k="1"><span class="n">1</span>By bike.<span class="cj" hidden>自転車で</span></button><button type="button" class="ch" data-q="28" data-k="2"><span class="n">2</span>By bus.<span class="cj" hidden>バスで</span></button><button type="button" class="ch" data-q="28" data-k="3"><span class="n">3</span>By train.<span class="cj" hidden>電車で</span></button><button type="button" class="ch" data-q="28" data-k="4"><span class="n">4</span>By car.<span class="cj" hidden>車で</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="28" disabled>答え合わせ</button><span class="result" data-q="28" aria-live="polite"></span></div>
+<div class="expl" data-q="28" hidden><div class="h">正解 <b>1</b>　自転車で</div><ul><li>Jack usually <b>rides his bike</b> to school.</li><li>車＝雨の日。</li></ul>
+<table class="ox"><tr class="o"><td class="m">1</td><td>自転車で</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr><tr><td class="m">2</td><td>バスで</td><td class="m">×</td><td>出てこない</td></tr><tr><td class="m">3</td><td>電車で</td><td class="m">×</td><td>出てこない</td></tr><tr><td class="m">4</td><td>車で</td><td class="m">×</td><td>雨の日だけ</td></tr></table><p class="tip"><span class="vl">ポイント</span>usually の文をさがす。</p></div>
+</div>
+<details class="sc" data-p="28"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="28" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 29</div></div></div><div class="turn" data-p="28" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en"><mark class="ev">Jack usually <strong class="key">rides his bike</strong> to school</mark> when the weather is nice. When it is rainy, Jack&#x27;s father takes him to school by car.</div><div class="jp">ジャックは天気がよいとき、ふだん自転車で学校に行く。雨のときは、お父さんが車で学校に連れていってくれる。</div></div></div><div class="turn" data-p="28" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: How does Jack usually go to school?</div><div class="jp">質問：ジャックはふだんどうやって学校に行くか。</div></div></div>
+</div></details></section><section class="prob" id="p29">
+<h3>No.30</h3>
+<div class="player" data-p="29">
+  <button type="button" class="btn main play" data-p="29">▶ 聞く</button>
+  <button type="button" class="btn again" data-p="29" aria-label="最初から">↺ 最初から</button>
+  <input type="range" class="seek" data-p="29" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+  <span class="time" data-p="29">0:00</span></div>
+<div class="pre"><span class="vl" style="display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">放送の前に</span>金額が3つ → 大人の料金。</div>
+<div class="qq">
+<div class="chs" data-q="29"><button type="button" class="ch" data-q="29" data-k="1"><span class="n">1</span>Three dollars.<span class="cj" hidden>3ドル</span></button><button type="button" class="ch" data-q="29" data-k="2"><span class="n">2</span>Five dollars.<span class="cj" hidden>5ドル</span></button><button type="button" class="ch" data-q="29" data-k="3"><span class="n">3</span>Eight dollars.<span class="cj" hidden>8ドル</span></button><button type="button" class="ch" data-q="29" data-k="4"><span class="n">4</span>Ten dollars.<span class="cj" hidden>10ドル</span></button></div>
+<div class="checkrow"><button type="button" class="btn check" data-q="29" disabled>答え合わせ</button><span class="result" data-q="29" aria-live="polite"></span></div>
+<div class="expl" data-q="29" hidden><div class="h">正解 <b>4</b>　10ドル</div><ul><li>kids $3、junior high $5、<b>adults $10</b></li></ul>
+<table class="ox"><tr><td class="m">1</td><td>3ドル</td><td class="m">×</td><td>子ども</td></tr><tr><td class="m">2</td><td>5ドル</td><td class="m">×</td><td>中学生</td></tr><tr><td class="m">3</td><td>8ドル</td><td class="m">×</td><td>出てこない</td></tr><tr class="o"><td class="m">4</td><td>10ドル</td><td class="m">○</td><td><span class="why ok">放送と同じ</span></td></tr></table><p class="tip"><span class="vl">ポイント</span>「だれ＝いくら」をメモ。</p></div>
+</div>
+<details class="sc" data-p="29"><summary>台本・和訳を見ながら聞く</summary>
+<p class="note"><mark class="ev">黄色</mark>が答えの根拠、<strong class="key">赤い太字</strong>が答えになる言葉です。行をタップすると、そこから流れます。</p><div class="script">
+<div class="turn" data-p="29" data-t="n"><span class="who narr">放送</span><div class="s"><div class="en">No. 30</div></div></div><div class="turn" data-p="29" data-t="0"><span class="who narr">放送</span><div class="s"><div class="en">Welcome to the city art museum. The fees are three dollars for kids, five dollars for junior high school students, and <mark class="ev"><strong class="key">ten dollars</strong> for adults</mark>.</div><div class="jp">市立美術館へようこそ。料金は子ども3ドル、中学生5ドル、大人10ドルです。</div></div></div><div class="turn" data-p="29" data-t="1"><span class="who q">質問</span><div class="s"><div class="en">Question: How much is the fee for adults?</div><div class="jp">質問：大人の料金はいくらか。</div></div></div>
+</div></details></section>
+<p class="score"><span id="score">答え合わせ：0／30問　正解：0問</span></p>
+<p style="text-align:center"><button type="button" class="btn" id="reset">はじめからやり直す</button></p>
+</div>
+<audio id="audio" preload="none"></audio>
+<script>var AURL = "https://media.eiken.or.jp/listening/grade_4/2026_01/4Q-part%d.mp3"; var P = [{"part": 1, "s": 179.46, "e": 222.2, "times": {"n": [179.76, 180.54], "0": [181.12, 181.91], "1": [182.56, 188.88], "2": [190.01, 193.94], "3": [194.73, 195.71], "4": [196.88, 197.33], "5": [198.14, 199.2]}}, {"part": 1, "s": 231.65, "e": 275.31, "times": {"n": [231.95, 233.02], "0": [234.16, 235.76], "1": [236.21, 239.53], "2": [240.06, 242.06], "3": [243.23, 245.65], "4": [246.79, 249.56], "5": [250.75, 252.96]}}, {"part": 1, "s": 284.76, "e": 332.67, "times": {"n": [285.06, 286.11], "0": [289.24, 291.05], "1": [291.74, 296.92], "2": [297.42, 299.9], "3": [300.68, 303.55], "4": [304.32, 307.15], "5": [307.95, 309.18]}}, {"part": 1, "s": 342.12, "e": 381.28, "times": {"n": [342.42, 343.5], "0": [344.64, 345.97], "1": [346.48, 347.83], "2": [348.42, 351.94], "3": [352.71, 355.68], "4": [356.45, 357.69], "5": [358.86, 361.2]}}, {"part": 1, "s": 390.7, "e": 434.54, "times": {"n": [391.0, 392.14], "0": [393.29, 397.28], "1": [397.89, 399.22], "2": [399.75, 403.36], "3": [404.14, 405.15], "4": [406.27, 408.54], "5": [409.73, 412.15]}}, {"part": 1, "s": 443.96, "e": 484.65, "times": {"n": [444.26, 445.34], "0": [446.5, 447.77], "1": [448.22, 449.62], "2": [450.14, 453.56], "3": [454.35, 457.6], "4": [458.39, 461.35], "5": [462.16, 463.81]}}, {"part": 1, "s": 494.08, "e": 539.79, "times": {"n": [494.38, 495.49], "0": [496.62, 499.73], "1": [500.08, 502.3], "2": [502.88, 506.33], "3": [507.11, 508.79], "4": [509.95, 512.78], "5": [513.95, 516.45]}}, {"part": 1, "s": 549.21, "e": 597.16, "times": {"n": [549.51, 550.46], "0": [551.59, 554.6], "1": [555.13, 556.77], "2": [557.4, 562.52], "3": [563.29, 566.31], "4": [567.09, 569.05], "5": [570.22, 572.62]}}, {"part": 1, "s": 606.59, "e": 650.95, "times": {"n": [606.89, 607.9], "0": [609.03, 610.79], "1": [611.29, 613.86], "2": [614.35, 615.89], "3": [616.96, 619.93], "4": [621.05, 624.23], "5": [625.38, 628.24]}}, {"part": 1, "s": 660.37, "e": 706.36, "times": {"n": [660.67, 661.66], "0": [662.82, 665.5], "1": [666.03, 667.87], "2": [668.41, 671.23], "3": [672.01, 675.47], "4": [676.26, 679.02], "5": [680.16, 682.85]}}, {"part": 2, "s": 35.69, "e": 66.71, "times": {"n": [35.99, 38.15], "0": [38.6, 40.84], "1": [41.47, 43.78], "2": [44.46, 45.2], "3": [46.32, 46.99], "4": [47.77, 49.57]}}, {"part": 2, "s": 76.13, "e": 115.41, "times": {"n": [76.43, 77.51], "0": [78.67, 80.56], "1": [81.08, 86.85], "2": [87.5, 89.09], "3": [89.59, 91.34], "4": [92.52, 95.24]}}, {"part": 2, "s": 124.86, "e": 165.88, "times": {"n": [125.16, 126.4], "0": [127.55, 130.5], "1": [130.91, 133.78], "2": [134.18, 135.17], "3": [135.53, 140.11], "4": [141.27, 144.92]}}, {"part": 2, "s": 175.34, "e": 218.42, "times": {"n": [175.64, 176.96], "0": [178.09, 179.46], "1": [180.03, 182.11], "2": [182.74, 184.65], "3": [185.22, 190.51], "4": [191.63, 196.49]}}, {"part": 2, "s": 227.86, "e": 272.7, "times": {"n": [228.16, 229.45], "0": [230.59, 235.16], "1": [235.51, 236.78], "2": [237.47, 240.56], "3": [241.17, 244.02], "4": [245.14, 249.88]}}, {"part": 2, "s": 282.14, "e": 327.4, "times": {"n": [282.44, 283.82], "0": [284.95, 287.9], "1": [288.4, 290.73], "2": [291.43, 295.96], "3": [296.49, 299.12], "4": [300.24, 304.41]}}, {"part": 2, "s": 336.83, "e": 381.25, "times": {"n": [337.13, 338.61], "0": [339.75, 343.24], "1": [343.69, 347.92], "2": [348.57, 351.37], "3": [351.88, 352.75], "4": [353.87, 358.74]}}, {"part": 2, "s": 390.68, "e": 434.27, "times": {"n": [390.98, 392.37], "0": [393.51, 396.18], "1": [396.7, 398.19], "2": [398.78, 401.34], "3": [401.87, 406.74], "4": [407.86, 412.13]}}, {"part": 2, "s": 443.69, "e": 487.03, "times": {"n": [443.99, 445.37], "0": [446.5, 450.72], "1": [451.23, 454.72], "2": [455.2, 456.7], "3": [457.23, 459.99], "4": [461.14, 465.0]}}, {"part": 2, "s": 496.47, "e": 542.63, "times": {"n": [496.77, 497.82], "0": [498.96, 501.2], "1": [501.65, 506.07], "2": [506.76, 511.88], "3": [512.27, 513.91], "4": [515.04, 519.03]}}, {"part": 3, "s": 35.89, "e": 78.93, "times": {"n": [36.19, 38.52], "0": [39.16, 52.43], "1": [53.22, 55.79]}}, {"part": 3, "s": 88.36, "e": 124.07, "times": {"n": [88.66, 90.03], "0": [91.2, 101.26], "1": [102.37, 105.86]}}, {"part": 3, "s": 133.52, "e": 172.41, "times": {"n": [133.82, 135.25], "0": [136.41, 149.19], "1": [150.02, 152.64]}}, {"part": 3, "s": 181.84, "e": 227.81, "times": {"n": [182.14, 183.63], "0": [184.78, 199.17], "1": [200.3, 204.52]}}, {"part": 3, "s": 237.27, "e": 277.19, "times": {"n": [237.57, 239.2], "0": [240.34, 252.63], "1": [253.76, 256.99]}}, {"part": 3, "s": 286.64, "e": 324.45, "times": {"n": [286.94, 288.56], "0": [289.7, 302.02], "1": [302.79, 305.3]}}, {"part": 3, "s": 333.91, "e": 381.92, "times": {"n": [334.21, 335.75], "0": [336.9, 353.21], "1": [353.96, 357.63]}}, {"part": 3, "s": 391.37, "e": 439.78, "times": {"n": [391.67, 393.14], "0": [394.29, 411.52], "1": [412.34, 415.26]}}, {"part": 3, "s": 449.23, "e": 490.94, "times": {"n": [449.53, 451.1], "0": [452.25, 465.46], "1": [466.27, 469.82]}}, {"part": 3, "s": 500.37, "e": 542.76, "times": {"n": [500.67, 501.7], "0": [502.84, 517.28], "1": [518.1, 521.05]}}]; var Q = [1, 3, 2, 1, 1, 1, 3, 1, 3, 2, 1, 2, 3, 4, 4, 3, 4, 3, 4, 1, 2, 3, 3, 4, 2, 4, 1, 3, 1, 4];
+</script>
+<script>
+(function () {
+  var audio = document.getElementById("audio");
+  var RATE = 1, cur = -1, pendingSeek = null, chosen = {}, checked = {};
+  function $all(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  function qp(sel, i) { return document.querySelector(sel + '[data-p="' + i + '"]'); }
+  function qq(sel, i) { return document.querySelector(sel + '[data-q="' + i + '"]'); }
+  function fmt(s) { if (!isFinite(s) || s < 0) s = 0; var m = Math.floor(s / 60), r = Math.floor(s % 60); return m + ":" + (r < 10 ? "0" : "") + r; }
+  function setBtn(i, on) { var b = qp(".play", i); if (b) b.textContent = on ? "⏸ 止める" : "▶ 聞く"; }
+  function clearNow() { $all(".turn.now").forEach(function (e) { e.classList.remove("now"); }); }
+  function src(i) { return AURL.replace("%d", P[i].part); }
+  function start(i, t) {
+    if (cur >= 0 && cur !== i) setBtn(cur, false);
+    clearNow(); cur = i;
+    var want = (t == null ? P[i].s : t);
+    if (audio.getAttribute("src") !== src(i)) { audio.src = src(i); pendingSeek = want; audio.load(); }
+    else { try { audio.currentTime = want; } catch (e) { pendingSeek = want; } }
+    audio.playbackRate = RATE; var pr = audio.play(); if (pr && pr.catch) pr.catch(function () {});
+  }
+  audio.addEventListener("loadedmetadata", function () { if (pendingSeek != null) { try { audio.currentTime = pendingSeek; } catch (e) {} } pendingSeek = null; audio.playbackRate = RATE; });
+  audio.addEventListener("play", function () { audio.playbackRate = RATE; if (cur >= 0) setBtn(cur, true); });
+  audio.addEventListener("pause", function () { if (cur >= 0) setBtn(cur, false); });
+  audio.addEventListener("error", function () { if (cur >= 0) { var tm = qp(".time", cur); if (tm) tm.textContent = "音声を読みこめません"; } });
+  audio.addEventListener("timeupdate", function () {
+    if (cur < 0 || pendingSeek != null) return;
+    var p = P[cur], now = audio.currentTime;
+    if (now >= p.e) { audio.pause(); clearNow(); return; }
+    var tm = qp(".time", cur), sk = qp(".seek", cur), d = p.e - p.s;
+    if (tm) tm.textContent = fmt(Math.max(0, now - p.s)) + " / " + fmt(d);
+    if (sk) sk.value = String(Math.max(0, Math.min(100, (now - p.s) / d * 100)));
+    var hit = null;
+    Object.keys(p.times).forEach(function (id) { var T = p.times[id]; if (now >= T[0] - 0.15 && now < T[1] + 0.35) hit = id; });
+    $all('.turn[data-p="' + cur + '"]').forEach(function (el) {
+      var on = el.getAttribute("data-t") === hit;
+      if (on && !el.classList.contains("now")) { el.classList.add("now"); var dd = el.closest("details"); if (dd && dd.open && !audio.paused) el.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+      else if (!on) el.classList.remove("now");
+    });
+  });
+  $all(".play").forEach(function (b) { b.addEventListener("click", function () {
+    var i = Number(b.getAttribute("data-p"));
+    if (cur === i && !audio.paused) { audio.pause(); return; }
+    if (cur === i && audio.currentTime > P[i].s && audio.currentTime < P[i].e - 0.5) { audio.play(); return; }
+    start(i); }); });
+  $all(".again").forEach(function (b) { b.addEventListener("click", function () { start(Number(b.getAttribute("data-p"))); }); });
+  $all(".seek").forEach(function (s) { s.addEventListener("input", function () { var i = Number(s.getAttribute("data-p")); start(i, P[i].s + Number(s.value) / 100 * (P[i].e - P[i].s)); }); });
+  $all(".turn").forEach(function (el) { el.addEventListener("click", function () { var i = Number(el.getAttribute("data-p")); var t = P[i].times[el.getAttribute("data-t")]; start(i, t ? t[0] - 0.1 : null); }); });
+  $all(".rate").forEach(function (b) { b.addEventListener("click", function () { RATE = Number(b.getAttribute("data-rate")); audio.playbackRate = RATE; $all(".rate").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); }); });
+  document.getElementById("openall").addEventListener("change", function (e) { $all("details.sc").forEach(function (d) { d.open = e.target.checked; }); });
+  $all(".ch").forEach(function (c) { c.setAttribute("aria-pressed", "false"); c.addEventListener("click", function () {
+    var i = c.getAttribute("data-q"); if (checked[i]) return; chosen[i] = Number(c.getAttribute("data-k"));
+    qq(".chs", i).querySelectorAll(".ch").forEach(function (x) { x.setAttribute("aria-pressed", x === c ? "true" : "false"); });
+    qq(".check", i).disabled = false; }); });
+  function updateScore() { var n = 0, ok = 0; Object.keys(checked).forEach(function (i) { n++; if (checked[i] === "ok") ok++; }); document.getElementById("score").textContent = "答え合わせ：" + n + "／" + Q.length + "問　正解：" + ok + "問"; }
+  $all(".check").forEach(function (b) { b.addEventListener("click", function () {
+    var i = b.getAttribute("data-q"); if (chosen[i] == null || checked[i]) return;
+    var A = Q[Number(i)], good = chosen[i] === A; checked[i] = good ? "ok" : "ng";
+    var r = qq(".result", i); r.textContent = good ? "○ 正解！" : "× 正解は " + A; r.className = "result " + (good ? "ok" : "ng");
+    qq(".chs", i).querySelectorAll(".ch").forEach(function (x) { var k = Number(x.getAttribute("data-k")); x.querySelector(".cj").hidden = false; if (k === A) x.classList.add("ok"); else if (k === chosen[i]) x.classList.add("ng"); });
+    b.disabled = true; qq(".expl", i).hidden = false; var d = qp("details.sc", i); if (d) d.open = true; updateScore(); }); });
+  document.getElementById("reset").addEventListener("click", function () {
+    chosen = {}; checked = {};
+    $all(".ch").forEach(function (x) { x.setAttribute("aria-pressed", "false"); x.classList.remove("ok"); x.classList.remove("ng"); x.querySelector(".cj").hidden = true; });
+    $all(".result").forEach(function (r) { r.textContent = ""; r.className = "result"; });
+    $all(".check").forEach(function (b) { b.disabled = true; });
+    $all(".expl").forEach(function (e) { e.hidden = true; });
+    $all("details.sc").forEach(function (d) { d.open = false; }); document.getElementById("openall").checked = false;
+    audio.pause(); updateScore(); window.scrollTo(0, 0); });
+})();
+</script>
+</body>
+</html>

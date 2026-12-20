@@ -557,7 +557,7 @@
   {
    "id": "eiken",
    "title": "英検対策",
-   "sub": "英検2級・3級 一次試験の過去問",
+   "sub": "英検2級・3級・4級 一次試験の過去問",
    "color": "#dc2626",
    "items": [
     {
@@ -771,6 +771,114 @@
         {
          "label": "解説（全問）",
          "url": "https://eleschool-compass.com/english/englishstudy/eiken3-kakomon-kaisetsu.html#k202503"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eiken4",
+     "title": "英検4級",
+     "sub": "公式の直近3回",
+     "memo": "問題と音声は英検協会の公式です。「問題（音声つき）」のページで、問番号を押すと問題・くわしい解説・やさしい解説が同じ問題に切りかわります。リスニングは第1部〜第3部の番号を押すと、その問題の放送から流れます。「解説（全問）」は外部サイトです。",
+     "source": "日本英語検定協会",
+     "groups": [
+      {
+       "title": "2026年度 第2回（10月実施）",
+       "links": [
+        {
+         "label": "問題（音声つき）",
+         "url": "mondai/eiken4-2026-2.html"
+        },
+        {
+         "label": "くわしい解説（筆記）",
+         "url": "kaisetsu/eiken4-2026-2-hikki.pdf"
+        },
+        {
+         "label": "やさしい解説（筆記・図つき）",
+         "url": "kaisetsu/eiken4-2026-2-yasashii.pdf"
+        },
+        {
+         "label": "リスニング解説（音声・台本つき）",
+         "url": "listen/eiken4-2026-2.html"
+        },
+        {
+         "label": "タブレット学習（1問ずつ）",
+         "url": "study/eiken4.html?r=2026-2"
+        },
+        {
+         "label": "単語・熟語チェッカー",
+         "url": "study/eiken4.html?r=2026-2&m=check"
+        },
+        {
+         "label": "解説（全問）",
+         "url": "https://eleschool-compass.com/english/englishstudy/eiken4-kakomon-kaisetsu.html#k202602"
+        }
+       ]
+      },
+      {
+       "title": "2026年度 第1回（5月実施）",
+       "links": [
+        {
+         "label": "問題（音声つき）",
+         "url": "mondai/eiken4-2026-1.html"
+        },
+        {
+         "label": "くわしい解説（筆記）",
+         "url": "kaisetsu/eiken4-2026-1-hikki.pdf"
+        },
+        {
+         "label": "やさしい解説（筆記・図つき）",
+         "url": "kaisetsu/eiken4-2026-1-yasashii.pdf"
+        },
+        {
+         "label": "リスニング解説（音声・台本つき）",
+         "url": "listen/eiken4-2026-1.html"
+        },
+        {
+         "label": "タブレット学習（1問ずつ）",
+         "url": "study/eiken4.html?r=2026-1"
+        },
+        {
+         "label": "単語・熟語チェッカー",
+         "url": "study/eiken4.html?r=2026-1&m=check"
+        },
+        {
+         "label": "解説（全問）",
+         "url": "https://eleschool-compass.com/english/englishstudy/eiken4-kakomon-kaisetsu.html#k202601"
+        }
+       ]
+      },
+      {
+       "title": "2025年度 第3回（1月実施）",
+       "links": [
+        {
+         "label": "問題（音声つき）",
+         "url": "mondai/eiken4-2025-3.html"
+        },
+        {
+         "label": "くわしい解説（筆記）",
+         "url": "kaisetsu/eiken4-2025-3-hikki.pdf"
+        },
+        {
+         "label": "やさしい解説（筆記・図つき）",
+         "url": "kaisetsu/eiken4-2025-3-yasashii.pdf"
+        },
+        {
+         "label": "リスニング解説（音声・台本つき）",
+         "url": "listen/eiken4-2025-3.html"
+        },
+        {
+         "label": "タブレット学習（1問ずつ）",
+         "url": "study/eiken4.html?r=2025-3"
+        },
+        {
+         "label": "単語・熟語チェッカー",
+         "url": "study/eiken4.html?r=2025-3&m=check"
+        },
+        {
+         "label": "解説（全問）",
+         "url": "https://eleschool-compass.com/english/englishstudy/eiken4-kakomon-kaisetsu.html#k202503"
         }
        ]
       }
