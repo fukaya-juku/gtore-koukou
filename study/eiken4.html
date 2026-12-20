@@ -12,7 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#1d2433;--soft:#5b6475;--line:#e3e6ec;--bg:#f4f5f8;--card:#fff;--navy:#1f2a44;--red:#d93a2f;--ok:#1f9d55;--ng:#d93a2f;
---b1:#1E6FD9;--b1s:#dcebff;--b2:#2E9E3E;--b2s:#ddf3df;--b3:#E07A00;--b3s:#ffe9cc;--b4:#d93a2f;--b4s:#ffe0dc;--b0:#6b7280;--b0s:#eceef2;--mk:#fff2a3;
+--b1:#1E6FD9;--b1s:#dcebff;--b2:#2E9E3E;--b2s:#ddf3df;--b3:#E07A00;--b3s:#ffe9cc;--b4:#d93a2f;--b4s:#ffe0dc;--b0:#6b7280;--b0s:#eceef2;--mk:#fff2a3;--lk:#a6d4fa;
 --font:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic","Meiryo",sans-serif}
 *{box-sizing:border-box}
 html,body{margin:0}
@@ -57,6 +57,8 @@ h2{font-size:19px;margin:0 0 10px;color:var(--navy)}
 .pr{display:block;font-family:var(--font);font-size:14px;font-weight:700;color:#7a4b00;margin-top:3px}
 .pr b{font-family:Georgia,serif;font-size:16px;color:var(--navy);margin-right:6px}
 .pr .kn{background:#FFF3C4;border-radius:6px;padding:0 6px;font-weight:500}
+.pr .kn .lk,.kana-lk{background:linear-gradient(transparent 30%,var(--lk) 30%);color:#0b5394;font-weight:900;border-radius:2px}
+@media (prefers-color-scheme:dark){:root{--lk:#2f5f86}}
 .pr .kn b.st{font-family:var(--font);font-size:inherit;color:#C00000;font-weight:900;margin:0}
 .say{border:none;background:none;font-size:18px;cursor:pointer;padding:0 4px;vertical-align:middle}
 .ch .chb{display:block}
@@ -183,8 +185,8 @@ const red=s=>s.replace(/\{\{(.+?)\}\}/g,'<span class="r">$1</span>');
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
 const top=()=>window.scrollTo({top:0,behavior:'smooth'});
 const KN=window.EIKEN4KANA||{};
-const kana=e=>(KN[e]||'').replace(/[\[\]]/g,'');
-const kanaH=e=>esc(KN[e]||'').replace(/\[(.+?)\]/g,'<b class="st">$1</b>');
+const kana=e=>(KN[e]||'').replace(/[\[\]{}]/g,'');
+const kanaH=e=>esc(KN[e]||'').replace(/\[(.+?)\]/g,'<b class="st">$1</b>').replace(/\{(.+?)\}/g,'<span class="lk">$1</span>');
 const say=e=>{try{const u=new SpeechSynthesisUtterance(String(e).replace(/[～~]/g,' ').replace(/one's/g,'your'));u.lang='en-US';u.rate=0.85;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(_){}};
 const prn=(e,withEn)=>`<span class="pr">${withEn?`<b>${esc(e)}</b>`:''}${kana(e)?`<span class="kn">${kanaH(e)}</span>`:''}<span class="say" role="button" data-say="${esc(e)}">🔊</span></span>`;
 document.addEventListener('click',ev=>{const t=ev.target.closest('[data-say]');if(t){ev.stopPropagation();say(t.dataset.say);}},true);
@@ -323,6 +325,7 @@ function check(){
     const cnt=c=>P2.filter(p=>c==='all'||p.cat===c).length;
     v.innerHTML=`<div class="card fade"><h1>単語・熟語チェッカー</h1>
       <p class="lead">${NAME}の大問1に出た単語・熟語・連語・文法を、1問ずつ4択でチェック。まちがえたものは最後に覚えて、もう一度テスト。</p>
+      <p class="lead" style="font-size:14px">読みの<b style="color:#C00000">赤い字</b>は強く読む所、<span class="kana-lk">青いマーカー</span>の所は音がつながる・消える・変わる所（実際に聞こえる音）。</p>
       <div class="flow3"><div><b>✍️</b>1問ずつ答える</div><div><b>🧠</b>まちがえた語を<br>1つずつ覚える</div><div><b>🔁</b>まちがえた語だけ<br>再テスト</div></div>
       <h2>何をやる？</h2><div class="opts" id="cats">${CATS.map(([c,t])=>`<button class="opt${c===cat?' on':''}" data-c="${c}">${t}（${cnt(c)}）</button>`).join('')}</div>
       <h2>出し方</h2><div class="opts" id="dir"><button class="opt${dir==='ej'?' on':''}" data-d="ej">英語 → 意味</button><button class="opt${dir==='je'?' on':''}" data-d="je">意味 → 英語</button></div>
